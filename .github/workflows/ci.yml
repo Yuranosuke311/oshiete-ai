@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: uv と Python 3.11 を用意する
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.11"
+          enable-cache: true
+
+      - name: 依存を入れる
+        run: uv sync --locked
+
+      - name: 書式（ruff format）
+        run: uv run ruff format --check .
+
+      - name: lint（ruff check）
+        run: uv run ruff check .
+
+      - name: テスト（pytest）
+        run: uv run pytest -q
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+
+      - name: 静的版のモックと Python の一致（node --test）
+        run: node --test tests/js/parity.test.mjs
+
+      - name: 静的版をビルドする
+        run: uv run python scripts/build_static.py

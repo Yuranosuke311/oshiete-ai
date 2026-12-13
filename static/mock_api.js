@@ -2,7 +2,7 @@
 //
 // app/dialogue.py・app/reflection.py・app/teacher.py のモック部分を JavaScript に移したもの。
 // Python と同じ結果になることを tests/js/parity.test.mjs で確かめる（期待値は
-// scripts/export_parity.py が Python から作る）。片方を直したら、もう片方も直してテストを回す。
+// tests/make_parity.py が Python から作る）。片方を直したら、もう片方も直してテストを回す。
 (function (root) {
   "use strict";
 
@@ -13,13 +13,77 @@
     return String(text).normalize("NFKC").replace(/\s+/g, "");
   }
 
-  function contains(text, keywords, patterns) {
-    return (keywords || []).some((k) => text.includes(normalize(k)))
-      || (patterns || []).some((p) => new RegExp(p).test(text));
+  // ---- 説明として数えない部分（質問・否定）----
+  // app/dialogue.py の understand と同じ規則で、正規表現の文字列も同じ。変えるときは両方を直す。
+  const CLAUSE = /([^、。!?]*)([、。!?]?)/g;
+  const ASK_MEANING = new RegExp(
+    "(って|とは)(何|なに)(?=$|です|だ|の|か)|(って|とは)なん(?=です|だ|なの)"
+    + "|どう(いう|ゆう)(こと|意味|いみ)(?=$|です|なの)",
+  );
+  const ASK_WHY = /なんで|どうして|なぜ/;
+  const ASK_END = /(の|のかな|んだろう|んだろ)$/;
+  const NEGATION_SRC =
+    "(じゃ|では)(な(い|くて|く|かっ)|ありません)|(とは|とも|には|は|も|に)?関係(な(い|くて|く|かっ)|ありません)";
+  const NEGATION = new RegExp(NEGATION_SRC);
+  const NEGATED_START = "はがも";
+  const NOT_ONLY = ["だけ", "ばかり"];
+  const TENTATIVE = ["か", "の"];
+  const GAP = "、";
+
+  /** 節が質問か（言葉の意味をたずねる節か、「なんで・どうして・なぜ」でたずねる節）。 */
+  function isQuestion(body, end, rest) {
+    if (ASK_MEANING.test(body)) return true;
+    const quoted = rest.startsWith("って") || rest.startsWith("と");
+    if (end === "?" && !quoted && (ASK_WHY.test(body) || body.endsWith("って"))) return true;
+    return ASK_WHY.test(body) && ASK_END.test(body);
   }
 
-  function ruleFound(rule, text) {
-    return contains(text, rule.keywords, rule.patterns);
+  /** 節から否定された部分を除く（「、」に置き換える）。 */
+  function dropNegated(body, end) {
+    const re = new RegExp(NEGATION_SRC, "g");
+    let pos = 0;
+    let m;
+    while ((re.lastIndex = pos), (m = re.exec(body))) {
+      const before = body.slice(0, m.index);
+      const after = body.slice(m.index + m[0].length);
+      const tentative = TENTATIVE.some((t) => after.startsWith(t)) || (!after && end === "?");
+      if (NOT_ONLY.some((w) => before.endsWith(w)) || tentative) {
+        pos = m.index + m[0].length;
+        continue;
+      }
+      const start = Math.max(...[...NEGATED_START].map((c) => before.lastIndexOf(c))) + 1;
+      body = body.slice(0, start) + GAP + after;
+      pos = start + GAP.length;
+    }
+    return body;
+  }
+
+  /** 発話から、説明として数えない部分（質問・否定）を除く。 */
+  function understand(utterance) {
+    const text = normalize(utterance);
+    let stated = "";
+    let affirmed = "";
+    for (const m of text.matchAll(CLAUSE)) {
+      const body = m[1];
+      const end = m[2];
+      if (!body && !end) continue;
+      if (isQuestion(body, end, text.slice(m.index + m[0].length))) continue;
+      stated += body + end;
+      affirmed += dropNegated(body, end) + end;
+    }
+    return { stated, affirmed };
+  }
+
+  function contains(said, keywords, patterns) {
+    const has = (keyword) => {
+      const k = normalize(keyword);
+      return (NEGATION.test(k) ? said.stated : said.affirmed).includes(k);
+    };
+    return (keywords || []).some(has) || (patterns || []).some((p) => new RegExp(p).test(said.affirmed));
+  }
+
+  function ruleFound(rule, said) {
+    return contains(said, rule.keywords, rule.patterns);
   }
 
   function newState(unit) {
@@ -30,28 +94,28 @@
 
   /** 要素の規則で発話を判定する。 */
   function mockEvaluate(unit, utterance) {
-    const text = normalize(utterance);
+    const said = understand(utterance);
     const levels = {};
     for (const c of unit.criteria) {
-      if (c.met_rules.every((r) => ruleFound(r, text))) levels[c.id] = "met";
-      else if (contains(text, c.partial_keywords, c.partial_patterns)) levels[c.id] = "partial";
+      if (c.met_rules.every((r) => ruleFound(r, said))) levels[c.id] = "met";
+      else if (contains(said, c.partial_keywords, c.partial_patterns)) levels[c.id] = "partial";
       else levels[c.id] = "none";
     }
-    const vague = unit.vague_patterns.filter((p) => contains(text, p.keywords, [])).map((p) => p.id);
+    const vague = unit.vague_patterns.filter((p) => contains(said, p.keywords, [])).map((p) => p.id);
     return { levels, vague };
   }
 
   /** まだ納得していない条件について、見つかった要素と足りない要素を返す。 */
   function mockClues(unit, state, utterance) {
-    const text = normalize(utterance);
+    const said = understand(utterance);
     const clues = [];
     for (const c of unit.criteria) {
       const cs = state.criteria[c.id] || { status: "none" };
       if (cs.status === "met") continue;
       clues.push({
         criterion_id: c.id,
-        found: c.met_rules.filter((r) => ruleFound(r, text)).map((r) => r.label),
-        missing: c.met_rules.filter((r) => !ruleFound(r, text)).map((r) => r.label),
+        found: c.met_rules.filter((r) => ruleFound(r, said)).map((r) => r.label),
+        missing: c.met_rules.filter((r) => !ruleFound(r, said)).map((r) => r.label),
       });
     }
     return clues;
@@ -320,7 +384,7 @@
   }
 
   const api = {
-    normalize, newState, mockEvaluate, mockClues, applyJudgement, mockTurn, buildReflection,
+    normalize, understand, newState, mockEvaluate, mockClues, applyJudgement, mockTurn, buildReflection,
     sessionToRecord, summarizeRecords, round1, createMockApi,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;

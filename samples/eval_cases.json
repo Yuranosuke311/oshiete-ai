@@ -270,6 +270,122 @@
    "expect": {}
   },
   {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "ひっくり返すってどういうこと？",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "なんで逆数をかけるの？",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "4になるのはなんで？",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "光合成ってなに？",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "日光が当たった葉ででんぷんができるってどういうこと？",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "空気の抵抗ってなに？",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "どうして同時に落ちるの？",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+   "expect": {
+    "why_bigger": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "同じ数をかけて1にするんじゃなくて、ひっくり返すだけだよ",
+   "expect": {
+    "why_reciprocal": "partial"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "日光じゃなくて水だよ",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "空気の抵抗じゃないよ",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "空気の抵抗は関係ないよ",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "答えは1じゃなくて4だよ",
+   "expect": {
+    "why_bigger": "partial"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "半分にするんじゃないよ",
+   "expect": {
+    "why_bigger": "partial"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+   "expect": {
+    "leaf_makes_starch": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "重さじゃなくて空気の抵抗のせいだよ",
+   "expect": {
+    "air_resistance": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+   "expect": {
+    "air_resistance": "met"
+   }
+  },
+  {
    "split": "test",
    "unit_id": "math6_fraction_div",
    "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",

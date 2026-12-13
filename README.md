@@ -1,5 +1,7 @@
 # おしえてAI：誤解を持つ生徒役 AI に教える（E-09）
 
+[![CI](https://github.com/Yuranosuke311/oshiete-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Yuranosuke311/oshiete-ai/actions/workflows/ci.yml)
+
 DevFest GDGoC Japan Hackathon 2026 の案出しで作った仮デモ（本番には別の作品で出場したため、持ち込まなかった PoC）。
 子どもが、よくある誤解を持った生徒役 AI に声で教える。AI は誤解に基づいて質問・反論し、正しい根拠が説明されたときだけ納得する。最後に子どもには振り返りを、教員にはクラスで説明に詰まったところの集計を返す。
 

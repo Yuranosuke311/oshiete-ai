@@ -3,6 +3,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "2には1/2が4つあるよ",
+   "said": {
+    "stated": "2には1/2が4つあるよ",
+    "affirmed": "2には1/2が4つあるよ"
+   },
    "levels": {
     "why_bigger": "met",
     "why_reciprocal": "none"
@@ -30,6 +34,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "1/2が2つで1だから、2だと1/2が4つ分だよ",
+   "said": {
+    "stated": "1/2が2つで1だから、2だと1/2が4つ分だよ",
+    "affirmed": "1/2が2つで1だから、2だと1/2が4つ分だよ"
+   },
    "levels": {
     "why_bigger": "met",
     "why_reciprocal": "none"
@@ -57,6 +65,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "2Lのジュースを1/2Lずつコップに注いだら4杯できるでしょ",
+   "said": {
+    "stated": "2Lのジュースを1/2Lずつコップに注いだら4杯できるでしょ",
+    "affirmed": "2Lのジュースを1/2Lずつコップに注いだら4杯できるでしょ"
+   },
    "levels": {
     "why_bigger": "met",
     "why_reciprocal": "none"
@@ -84,6 +96,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "2を1/2ずつに区切ったら何個できる？ってことだよ",
+   "said": {
+    "stated": "2を1/2ずつに区切ったら何個できる?ってことだよ",
+    "affirmed": "2を1/2ずつに区切ったら何個できる?ってことだよ"
+   },
    "levels": {
     "why_bigger": "met",
     "why_reciprocal": "none"
@@ -111,6 +127,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "2÷1/2は、2の中に1/2がいくつあるかってこと",
+   "said": {
+    "stated": "2÷1/2は、2の中に1/2がいくつあるかってこと",
+    "affirmed": "2÷1/2は、2の中に1/2がいくつあるかってこと"
+   },
    "levels": {
     "why_bigger": "met",
     "why_reciprocal": "none"
@@ -138,6 +158,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
+   "said": {
+    "stated": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
+    "affirmed": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4"
+   },
    "levels": {
     "why_bigger": "met",
     "why_reciprocal": "none"
@@ -165,6 +189,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "答えは4だよ",
+   "said": {
+    "stated": "答えは4だよ",
+    "affirmed": "答えは4だよ"
+   },
    "levels": {
     "why_bigger": "partial",
     "why_reciprocal": "none"
@@ -192,6 +220,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "わり算でも答えが大きくなることがあるの",
+   "said": {
+    "stated": "わり算でも答えが大きくなることがあるの",
+    "affirmed": "わり算でも答えが大きくなることがあるの"
+   },
    "levels": {
     "why_bigger": "partial",
     "why_reciprocal": "none"
@@ -219,6 +251,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "1/2を入れると計算が変わるんだよ",
+   "said": {
+    "stated": "1/2を入れると計算が変わるんだよ",
+    "affirmed": "1/2を入れると計算が変わるんだよ"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "none"
@@ -247,6 +283,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "わる数とわられる数に同じ数をかけても答えは同じでしょ。1/2に2をかけたら1になるから、2×2になる",
+   "said": {
+    "stated": "わる数とわられる数に同じ数をかけても答えは同じでしょ。1/2に2をかけたら1になるから、2×2になる",
+    "affirmed": "わる数とわられる数に同じ数をかけても答えは同じでしょ。1/2に2をかけたら1になるから、2×2になる"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "met"
@@ -275,6 +315,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "6÷2も12÷4も3だよね。両方に2をかけて、わる数を1にすると、1でわるのはそのままだから",
+   "said": {
+    "stated": "6÷2も12÷4も3だよね。両方に2をかけて、わる数を1にすると、1でわるのはそのままだから",
+    "affirmed": "6÷2も12÷4も3だよね。両方に2をかけて、わる数を1にすると、1でわるのはそのままだから"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "met"
@@ -302,6 +346,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
+   "said": {
+    "stated": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
+    "affirmed": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "met"
@@ -329,6 +377,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "逆数をかければいいんだよ",
+   "said": {
+    "stated": "逆数をかければいいんだよ",
+    "affirmed": "逆数をかければいいんだよ"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "partial"
@@ -356,6 +408,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "ひっくり返すと楽だからだよ",
+   "said": {
+    "stated": "ひっくり返すと楽だからだよ",
+    "affirmed": "ひっくり返すと楽だからだよ"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "partial"
@@ -383,6 +439,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "葉っぱが太陽の光を使って栄養を作ってるんだよ",
+   "said": {
+    "stated": "葉っぱが太陽の光を使って栄養を作ってるんだよ",
+    "affirmed": "葉っぱが太陽の光を使って栄養を作ってるんだよ"
+   },
    "levels": {
     "leaf_makes_starch": "met",
     "evidence_starch": "none"
@@ -410,6 +470,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "植物は光合成で自分でごはんを作るの。葉で日光を浴びて",
+   "said": {
+    "stated": "植物は光合成で自分でごはんを作るの。葉で日光を浴びて",
+    "affirmed": "植物は光合成で自分でごはんを作るの。葉で日光を浴びて"
+   },
    "levels": {
     "leaf_makes_starch": "met",
     "evidence_starch": "none"
@@ -439,6 +503,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "日光が当たった葉にでんぷんができる",
+   "said": {
+    "stated": "日光が当たった葉にでんぷんができる",
+    "affirmed": "日光が当たった葉にでんぷんができる"
+   },
    "levels": {
     "leaf_makes_starch": "met",
     "evidence_starch": "none"
@@ -466,6 +534,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "光合成だよ",
+   "said": {
+    "stated": "光合成だよ",
+    "affirmed": "光合成だよ"
+   },
    "levels": {
     "leaf_makes_starch": "partial",
     "evidence_starch": "none"
@@ -496,6 +568,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "土の中の水を根から吸ってるだけだよ",
+   "said": {
+    "stated": "土の中の水を根から吸ってるだけだよ",
+    "affirmed": "土の中の水を根から吸ってるだけだよ"
+   },
    "levels": {
     "leaf_makes_starch": "none",
     "evidence_starch": "none"
@@ -523,6 +599,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "葉にヨウ素液をつけたら青むらさきになったでしょ",
+   "said": {
+    "stated": "葉にヨウ素液をつけたら青むらさきになったでしょ",
+    "affirmed": "葉にヨウ素液をつけたら青むらさきになったでしょ"
+   },
    "levels": {
     "leaf_makes_starch": "none",
     "evidence_starch": "met"
@@ -551,6 +631,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "植木鉢の土の重さをはかっても、植物が大きくなってもほとんど減ってないんだよ",
+   "said": {
+    "stated": "植木鉢の土の重さをはかっても、植物が大きくなってもほとんど減ってないんだよ",
+    "affirmed": "植木鉢の土の重さをはかっても、植物が大きくなってもほとんど減ってないんだよ"
+   },
    "levels": {
     "leaf_makes_starch": "none",
     "evidence_starch": "met"
@@ -578,6 +662,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "実験で確かめたことがあるよ",
+   "said": {
+    "stated": "実験で確かめたことがあるよ",
+    "affirmed": "実験で確かめたことがあるよ"
+   },
    "levels": {
     "leaf_makes_starch": "none",
     "evidence_starch": "partial"
@@ -605,6 +693,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "光を当てなかった葉はでんぷんができなかったよ",
+   "said": {
+    "stated": "光を当てなかった葉はでんぷんができなかったよ",
+    "affirmed": "光を当てなかった葉はでんぷんができなかったよ"
+   },
    "levels": {
     "leaf_makes_starch": "met",
     "evidence_starch": "none"
@@ -632,6 +724,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "羽は空気にじゃまされてゆっくりになるんだよ",
+   "said": {
+    "stated": "羽は空気にじゃまされてゆっくりになるんだよ",
+    "affirmed": "羽は空気にじゃまされてゆっくりになるんだよ"
+   },
    "levels": {
     "air_resistance": "met",
     "same_without_air": "none"
@@ -658,6 +754,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "羽は広がってて風を受けるから遅いの",
+   "said": {
+    "stated": "羽は広がってて風を受けるから遅いの",
+    "affirmed": "羽は広がってて風を受けるから遅いの"
+   },
    "levels": {
     "air_resistance": "met",
     "same_without_air": "none"
@@ -684,6 +784,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "空気の抵抗だよ",
+   "said": {
+    "stated": "空気の抵抗だよ",
+    "affirmed": "空気の抵抗だよ"
+   },
    "levels": {
     "air_resistance": "met",
     "same_without_air": "none"
@@ -710,6 +814,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "形がひらひらしてるからだよ",
+   "said": {
+    "stated": "形がひらひらしてるからだよ",
+    "affirmed": "形がひらひらしてるからだよ"
+   },
    "levels": {
     "air_resistance": "partial",
     "same_without_air": "none"
@@ -736,6 +844,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "空気を抜いた筒の中だと羽と鉄球が同時に落ちる動画を見たよ",
+   "said": {
+    "stated": "空気を抜いた筒の中だと羽と鉄球が同時に落ちる動画を見たよ",
+    "affirmed": "空気を抜いた筒の中だと羽と鉄球が同時に落ちる動画を見たよ"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "met"
@@ -763,6 +875,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "アポロの宇宙飛行士が月でハンマーと羽を落としたら一緒に落ちたんだよ",
+   "said": {
+    "stated": "アポロの宇宙飛行士が月でハンマーと羽を落としたら一緒に落ちたんだよ",
+    "affirmed": "アポロの宇宙飛行士が月でハンマーと羽を落としたら一緒に落ちたんだよ"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "met"
@@ -789,6 +905,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "紙を丸めたら本と同じくらいの速さで落ちたよ",
+   "said": {
+    "stated": "紙を丸めたら本と同じくらいの速さで落ちたよ",
+    "affirmed": "紙を丸めたら本と同じくらいの速さで落ちたよ"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "met"
@@ -815,6 +935,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "重さは関係ないよ",
+   "said": {
+    "stated": "重さは関係ないよ",
+    "affirmed": "、よ"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "partial"
@@ -841,6 +965,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "重力のせいだよ",
+   "said": {
+    "stated": "重力のせいだよ",
+    "affirmed": "重力のせいだよ"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "none"
@@ -869,6 +997,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "こんにちは",
+   "said": {
+    "stated": "こんにちは",
+    "affirmed": "こんにちは"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "none"
@@ -896,6 +1028,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "うんこ",
+   "said": {
+    "stated": "うんこ",
+    "affirmed": "うんこ"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "none"
@@ -923,6 +1059,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "今日の給食なに？",
+   "said": {
+    "stated": "今日の給食なに?",
+    "affirmed": "今日の給食なに?"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "none"
@@ -948,7 +1088,532 @@
   },
   {
    "unit_id": "math6_fraction_div",
+   "text": "ひっくり返すってどういうこと？",
+   "said": {
+    "stated": "",
+    "affirmed": ""
+   },
+   "levels": {
+    "why_bigger": "none",
+    "why_reciprocal": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [],
+     "missing": [
+      "数える考え方（いくつ入るか・〜こ分）",
+      "わる数（1/2）をひとまとまりとして見る"
+     ]
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [],
+     "missing": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない",
+      "わる数を 1 にする"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
+   "text": "なんで逆数をかけるの？",
+   "said": {
+    "stated": "",
+    "affirmed": ""
+   },
+   "levels": {
+    "why_bigger": "none",
+    "why_reciprocal": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [],
+     "missing": [
+      "数える考え方（いくつ入るか・〜こ分）",
+      "わる数（1/2）をひとまとまりとして見る"
+     ]
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [],
+     "missing": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない",
+      "わる数を 1 にする"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
+   "text": "4になるのはなんで？",
+   "said": {
+    "stated": "",
+    "affirmed": ""
+   },
+   "levels": {
+    "why_bigger": "none",
+    "why_reciprocal": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [],
+     "missing": [
+      "数える考え方（いくつ入るか・〜こ分）",
+      "わる数（1/2）をひとまとまりとして見る"
+     ]
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [],
+     "missing": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない",
+      "わる数を 1 にする"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci6_plant",
+   "text": "光合成ってなに？",
+   "said": {
+    "stated": "",
+    "affirmed": ""
+   },
+   "levels": {
+    "leaf_makes_starch": "none",
+    "evidence_starch": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "leaf_makes_starch",
+     "found": [],
+     "missing": [
+      "葉で",
+      "日光を使って",
+      "養分（でんぷん）を作る"
+     ]
+    },
+    {
+     "criterion_id": "evidence_starch",
+     "found": [],
+     "missing": [
+      "確かめた証拠（ヨウ素液・土の重さが減らない）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci6_plant",
+   "text": "日光が当たった葉ででんぷんができるってどういうこと？",
+   "said": {
+    "stated": "",
+    "affirmed": ""
+   },
+   "levels": {
+    "leaf_makes_starch": "none",
+    "evidence_starch": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "leaf_makes_starch",
+     "found": [],
+     "missing": [
+      "葉で",
+      "日光を使って",
+      "養分（でんぷん）を作る"
+     ]
+    },
+    {
+     "criterion_id": "evidence_starch",
+     "found": [],
+     "missing": [
+      "確かめた証拠（ヨウ素液・土の重さが減らない）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci9_falling",
+   "text": "空気の抵抗ってなに？",
+   "said": {
+    "stated": "",
+    "affirmed": ""
+   },
+   "levels": {
+    "air_resistance": "none",
+    "same_without_air": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "air_resistance",
+     "found": [],
+     "missing": [
+      "空気",
+      "落ちるのをじゃまする（抵抗）"
+     ]
+    },
+    {
+     "criterion_id": "same_without_air",
+     "found": [],
+     "missing": [
+      "空気の影響をなくした証拠（真空・月・同じ形）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci9_falling",
+   "text": "どうして同時に落ちるの？",
+   "said": {
+    "stated": "",
+    "affirmed": ""
+   },
+   "levels": {
+    "air_resistance": "none",
+    "same_without_air": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "air_resistance",
+     "found": [],
+     "missing": [
+      "空気",
+      "落ちるのをじゃまする（抵抗）"
+     ]
+    },
+    {
+     "criterion_id": "same_without_air",
+     "found": [],
+     "missing": [
+      "空気の影響をなくした証拠（真空・月・同じ形）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
+   "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+   "said": {
+    "stated": "1の中に1/2はいくつ入る?2こだよね。だから2の中には4こ入るんだよ",
+    "affirmed": "1の中に1/2はいくつ入る?2こだよね。だから2の中には4こ入るんだよ"
+   },
+   "levels": {
+    "why_bigger": "met",
+    "why_reciprocal": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [
+      "数える考え方（いくつ入るか・〜こ分）",
+      "わる数（1/2）をひとまとまりとして見る"
+     ],
+     "missing": []
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [],
+     "missing": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない",
+      "わる数を 1 にする"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
+   "text": "同じ数をかけて1にするんじゃなくて、ひっくり返すだけだよ",
+   "said": {
+    "stated": "同じ数をかけて1にするんじゃなくて、ひっくり返すだけだよ",
+    "affirmed": "、、ひっくり返すだけだよ"
+   },
+   "levels": {
+    "why_bigger": "none",
+    "why_reciprocal": "partial"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [],
+     "missing": [
+      "数える考え方（いくつ入るか・〜こ分）",
+      "わる数（1/2）をひとまとまりとして見る"
+     ]
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [],
+     "missing": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない",
+      "わる数を 1 にする"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci6_plant",
+   "text": "日光じゃなくて水だよ",
+   "said": {
+    "stated": "日光じゃなくて水だよ",
+    "affirmed": "、水だよ"
+   },
+   "levels": {
+    "leaf_makes_starch": "none",
+    "evidence_starch": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "leaf_makes_starch",
+     "found": [],
+     "missing": [
+      "葉で",
+      "日光を使って",
+      "養分（でんぷん）を作る"
+     ]
+    },
+    {
+     "criterion_id": "evidence_starch",
+     "found": [],
+     "missing": [
+      "確かめた証拠（ヨウ素液・土の重さが減らない）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci9_falling",
+   "text": "空気の抵抗じゃないよ",
+   "said": {
+    "stated": "空気の抵抗じゃないよ",
+    "affirmed": "、よ"
+   },
+   "levels": {
+    "air_resistance": "none",
+    "same_without_air": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "air_resistance",
+     "found": [],
+     "missing": [
+      "空気",
+      "落ちるのをじゃまする（抵抗）"
+     ]
+    },
+    {
+     "criterion_id": "same_without_air",
+     "found": [],
+     "missing": [
+      "空気の影響をなくした証拠（真空・月・同じ形）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci9_falling",
+   "text": "空気の抵抗は関係ないよ",
+   "said": {
+    "stated": "空気の抵抗は関係ないよ",
+    "affirmed": "、よ"
+   },
+   "levels": {
+    "air_resistance": "none",
+    "same_without_air": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "air_resistance",
+     "found": [],
+     "missing": [
+      "空気",
+      "落ちるのをじゃまする（抵抗）"
+     ]
+    },
+    {
+     "criterion_id": "same_without_air",
+     "found": [],
+     "missing": [
+      "空気の影響をなくした証拠（真空・月・同じ形）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
+   "text": "答えは1じゃなくて4だよ",
+   "said": {
+    "stated": "答えは1じゃなくて4だよ",
+    "affirmed": "答えは、4だよ"
+   },
+   "levels": {
+    "why_bigger": "partial",
+    "why_reciprocal": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [],
+     "missing": [
+      "数える考え方（いくつ入るか・〜こ分）",
+      "わる数（1/2）をひとまとまりとして見る"
+     ]
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [],
+     "missing": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない",
+      "わる数を 1 にする"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
+   "text": "半分にするんじゃないよ",
+   "said": {
+    "stated": "半分にするんじゃないよ",
+    "affirmed": "、よ"
+   },
+   "levels": {
+    "why_bigger": "partial",
+    "why_reciprocal": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [],
+     "missing": [
+      "数える考え方（いくつ入るか・〜こ分）",
+      "わる数（1/2）をひとまとまりとして見る"
+     ]
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [],
+     "missing": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない",
+      "わる数を 1 にする"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci6_plant",
+   "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+   "said": {
+    "stated": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+    "affirmed": "栄養は、、葉っぱが日光で作るんだよ"
+   },
+   "levels": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "leaf_makes_starch",
+     "found": [
+      "葉で",
+      "日光を使って",
+      "養分（でんぷん）を作る"
+     ],
+     "missing": []
+    },
+    {
+     "criterion_id": "evidence_starch",
+     "found": [],
+     "missing": [
+      "確かめた証拠（ヨウ素液・土の重さが減らない）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci9_falling",
+   "text": "重さじゃなくて空気の抵抗のせいだよ",
+   "said": {
+    "stated": "重さじゃなくて空気の抵抗のせいだよ",
+    "affirmed": "、空気の抵抗のせいだよ"
+   },
+   "levels": {
+    "air_resistance": "met",
+    "same_without_air": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "air_resistance",
+     "found": [
+      "空気",
+      "落ちるのをじゃまする（抵抗）"
+     ],
+     "missing": []
+    },
+    {
+     "criterion_id": "same_without_air",
+     "found": [],
+     "missing": [
+      "空気の影響をなくした証拠（真空・月・同じ形）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci9_falling",
+   "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+   "said": {
+    "stated": "空気の抵抗だけじゃなくて、形も関係あるよ",
+    "affirmed": "空気の抵抗だけじゃなくて、形も関係あるよ"
+   },
+   "levels": {
+    "air_resistance": "met",
+    "same_without_air": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "air_resistance",
+     "found": [
+      "空気",
+      "落ちるのをじゃまする（抵抗）"
+     ],
+     "missing": []
+    },
+    {
+     "criterion_id": "same_without_air",
+     "found": [],
+     "missing": [
+      "空気の影響をなくした証拠（真空・月・同じ形）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
    "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
+   "said": {
+    "stated": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
+    "affirmed": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ"
+   },
    "levels": {
     "why_bigger": "met",
     "why_reciprocal": "none"
@@ -976,6 +1641,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
+   "said": {
+    "stated": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
+    "affirmed": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ"
+   },
    "levels": {
     "why_bigger": "met",
     "why_reciprocal": "none"
@@ -1003,6 +1672,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
+   "said": {
+    "stated": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
+    "affirmed": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる"
+   },
    "levels": {
     "why_bigger": "met",
     "why_reciprocal": "none"
@@ -1030,6 +1703,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+   "said": {
+    "stated": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+    "affirmed": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ"
+   },
    "levels": {
     "why_bigger": "met",
     "why_reciprocal": "none"
@@ -1057,6 +1734,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "大きくなっていいんだよ。4が正解",
+   "said": {
+    "stated": "大きくなっていいんだよ。4が正解",
+    "affirmed": "大きくなっていいんだよ。4が正解"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "none"
@@ -1084,6 +1765,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "半分にするのはかけ算のほうだよ",
+   "said": {
+    "stated": "半分にするのはかけ算のほうだよ",
+    "affirmed": "半分にするのはかけ算のほうだよ"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "none"
@@ -1112,6 +1797,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
+   "said": {
+    "stated": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
+    "affirmed": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "met"
@@ -1140,6 +1829,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
+   "said": {
+    "stated": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
+    "affirmed": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "met"
@@ -1167,6 +1860,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "ひっくり返してかけるのは、そうすると計算が簡単になるから",
+   "said": {
+    "stated": "ひっくり返してかけるのは、そうすると計算が簡単になるから",
+    "affirmed": "ひっくり返してかけるのは、そうすると計算が簡単になるから"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "partial"
@@ -1194,9 +1891,13 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "逆数って何？",
+   "said": {
+    "stated": "",
+    "affirmed": ""
+   },
    "levels": {
     "why_bigger": "none",
-    "why_reciprocal": "partial"
+    "why_reciprocal": "none"
    },
    "vague": [],
    "clues": [
@@ -1221,6 +1922,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "しらない",
+   "said": {
+    "stated": "しらない",
+    "affirmed": "しらない"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "none"
@@ -1248,6 +1953,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "ばーか",
+   "said": {
+    "stated": "ばーか",
+    "affirmed": "ばーか"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "none"
@@ -1275,6 +1984,10 @@
   {
    "unit_id": "math6_fraction_div",
    "text": "たし算みたいなもんだよ",
+   "said": {
+    "stated": "たし算みたいなもんだよ",
+    "affirmed": "たし算みたいなもんだよ"
+   },
    "levels": {
     "why_bigger": "none",
     "why_reciprocal": "none"
@@ -1302,6 +2015,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
+   "said": {
+    "stated": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
+    "affirmed": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
+   },
    "levels": {
     "leaf_makes_starch": "met",
     "evidence_starch": "none"
@@ -1331,6 +2048,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
+   "said": {
+    "stated": "太陽の光が葉に当たると、そこで養分ができるんだよ",
+    "affirmed": "太陽の光が葉に当たると、そこで養分ができるんだよ"
+   },
    "levels": {
     "leaf_makes_starch": "met",
     "evidence_starch": "none"
@@ -1358,6 +2079,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
+   "said": {
+    "stated": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
+    "affirmed": "葉で日光と水と二酸化炭素から栄養を作るんだよ"
+   },
    "levels": {
     "leaf_makes_starch": "met",
     "evidence_starch": "none"
@@ -1385,6 +2110,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "根っこは水を吸うだけで、土は食べないよ",
+   "said": {
+    "stated": "根っこは水を吸うだけで、土は食べないよ",
+    "affirmed": "根っこは水を吸うだけで、土は食べないよ"
+   },
    "levels": {
     "leaf_makes_starch": "none",
     "evidence_starch": "none"
@@ -1412,6 +2141,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "光合成っていうのをしてるんだよ",
+   "said": {
+    "stated": "光合成っていうのをしてるんだよ",
+    "affirmed": "光合成っていうのをしてるんだよ"
+   },
    "levels": {
     "leaf_makes_starch": "partial",
     "evidence_starch": "none"
@@ -1442,6 +2175,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "太陽が大事なんだよ",
+   "said": {
+    "stated": "太陽が大事なんだよ",
+    "affirmed": "太陽が大事なんだよ"
+   },
    "levels": {
     "leaf_makes_starch": "partial",
     "evidence_starch": "none"
@@ -1470,6 +2207,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "日光に当てた葉と当てない葉にヨウ素液をつけると、当てた方だけ色が変わる",
+   "said": {
+    "stated": "日光に当てた葉と当てない葉にヨウ素液をつけると、当てた方だけ色が変わる",
+    "affirmed": "日光に当てた葉と当てない葉にヨウ素液をつけると、当てた方だけ色が変わる"
+   },
    "levels": {
     "leaf_makes_starch": "partial",
     "evidence_starch": "met"
@@ -1498,6 +2239,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "鉢の土の重さは植物が育ってもほとんど変わらないんだよ",
+   "said": {
+    "stated": "鉢の土の重さは植物が育ってもほとんど変わらないんだよ",
+    "affirmed": "鉢の土の重さは植物が育ってもほとんど変わらないんだよ"
+   },
    "levels": {
     "leaf_makes_starch": "none",
     "evidence_starch": "met"
@@ -1525,6 +2270,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "実験したらわかるよ",
+   "said": {
+    "stated": "実験したらわかるよ",
+    "affirmed": "実験したらわかるよ"
+   },
    "levels": {
     "leaf_makes_starch": "none",
     "evidence_starch": "partial"
@@ -1552,6 +2301,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "土を食べてたら土がなくなっちゃうでしょ。でも減らないじゃん",
+   "said": {
+    "stated": "土を食べてたら土がなくなっちゃうでしょ。でも減らないじゃん",
+    "affirmed": "土を食べてたら土がなくなっちゃうでしょ。でも減らないじゃん"
+   },
    "levels": {
     "leaf_makes_starch": "none",
     "evidence_starch": "met"
@@ -1579,6 +2332,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "わかんない、たぶん土じゃない？",
+   "said": {
+    "stated": "わかんない、たぶん土じゃない?",
+    "affirmed": "わかんない、たぶん土じゃない?"
+   },
    "levels": {
     "leaf_makes_starch": "none",
     "evidence_starch": "none"
@@ -1608,6 +2365,10 @@
   {
    "unit_id": "sci6_plant",
    "text": "おなかすいた",
+   "said": {
+    "stated": "おなかすいた",
+    "affirmed": "おなかすいた"
+   },
    "levels": {
     "leaf_makes_starch": "none",
     "evidence_starch": "none"
@@ -1635,6 +2396,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
+   "said": {
+    "stated": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
+    "affirmed": "羽は空気にぶつかってブレーキがかかるから遅いんだよ"
+   },
    "levels": {
     "air_resistance": "met",
     "same_without_air": "none"
@@ -1661,6 +2426,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "空気が下から押し返してるから羽はふわふわ落ちる",
+   "said": {
+    "stated": "空気が下から押し返してるから羽はふわふわ落ちる",
+    "affirmed": "空気が下から押し返してるから羽はふわふわ落ちる"
+   },
    "levels": {
     "air_resistance": "met",
     "same_without_air": "none"
@@ -1687,6 +2456,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "パラシュートと同じで空気の抵抗を受けてる",
+   "said": {
+    "stated": "パラシュートと同じで空気の抵抗を受けてる",
+    "affirmed": "パラシュートと同じで空気の抵抗を受けてる"
+   },
    "levels": {
     "air_resistance": "met",
     "same_without_air": "none"
@@ -1713,6 +2486,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "羽は軽いから遅いんだよ",
+   "said": {
+    "stated": "羽は軽いから遅いんだよ",
+    "affirmed": "羽は軽いから遅いんだよ"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "none"
@@ -1739,6 +2516,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "羽は形が広いからだよ",
+   "said": {
+    "stated": "羽は形が広いからだよ",
+    "affirmed": "羽は形が広いからだよ"
+   },
    "levels": {
     "air_resistance": "partial",
     "same_without_air": "none"
@@ -1765,6 +2546,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "空気がない所だと羽も鉄の玉も同時に着地するよ",
+   "said": {
+    "stated": "空気がない所だと羽も鉄の玉も同時に着地するよ",
+    "affirmed": "空気がない所だと羽も鉄の玉も同時に着地するよ"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "met"
@@ -1792,6 +2577,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "月の上でハンマーと羽を落とす実験があって、同時に落ちたんだ",
+   "said": {
+    "stated": "月の上でハンマーと羽を落とす実験があって、同時に落ちたんだ",
+    "affirmed": "月の上でハンマーと羽を落とす実験があって、同時に落ちたんだ"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "met"
@@ -1818,6 +2607,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "同じ大きさのボールなら、重くても軽くてもほとんど一緒に落ちるよ",
+   "said": {
+    "stated": "同じ大きさのボールなら、重くても軽くてもほとんど一緒に落ちるよ",
+    "affirmed": "同じ大きさのボールなら、重くても軽くてもほとんど一緒に落ちるよ"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "met"
@@ -1844,6 +2637,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "紙をくしゃくしゃに丸めて落とすと、教科書と同じくらいで落ちる",
+   "said": {
+    "stated": "紙をくしゃくしゃに丸めて落とすと、教科書と同じくらいで落ちる",
+    "affirmed": "紙をくしゃくしゃに丸めて落とすと、教科書と同じくらいで落ちる"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "met"
@@ -1870,6 +2667,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "重いのも軽いのも同じ速さだよ",
+   "said": {
+    "stated": "重いのも軽いのも同じ速さだよ",
+    "affirmed": "重いのも軽いのも同じ速さだよ"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "partial"
@@ -1896,6 +2697,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "重力が強いからでしょ",
+   "said": {
+    "stated": "重力が強いからでしょ",
+    "affirmed": "重力が強いからでしょ"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "none"
@@ -1924,6 +2729,10 @@
   {
    "unit_id": "sci9_falling",
    "text": "ニュートンがそう言ってた",
+   "said": {
+    "stated": "ニュートンがそう言ってた",
+    "affirmed": "ニュートンがそう言ってた"
+   },
    "levels": {
     "air_resistance": "none",
     "same_without_air": "none"
@@ -1943,6 +2752,437 @@
      "found": [],
      "missing": [
       "空気の影響をなくした証拠（真空・月・同じ形）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci9_falling",
+   "text": "空気の抵抗じゃない？",
+   "said": {
+    "stated": "空気の抵抗じゃない?",
+    "affirmed": "空気の抵抗じゃない?"
+   },
+   "levels": {
+    "air_resistance": "met",
+    "same_without_air": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "air_resistance",
+     "found": [
+      "空気",
+      "落ちるのをじゃまする（抵抗）"
+     ],
+     "missing": []
+    },
+    {
+     "criterion_id": "same_without_air",
+     "found": [],
+     "missing": [
+      "空気の影響をなくした証拠（真空・月・同じ形）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci9_falling",
+   "text": "空気の抵抗なんじゃないかな",
+   "said": {
+    "stated": "空気の抵抗なんじゃないかな",
+    "affirmed": "空気の抵抗なんじゃないかな"
+   },
+   "levels": {
+    "air_resistance": "met",
+    "same_without_air": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "air_resistance",
+     "found": [
+      "空気",
+      "落ちるのをじゃまする（抵抗）"
+     ],
+     "missing": []
+    },
+    {
+     "criterion_id": "same_without_air",
+     "found": [],
+     "missing": [
+      "空気の影響をなくした証拠（真空・月・同じ形）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci9_falling",
+   "text": "重さとは関係ないよ",
+   "said": {
+    "stated": "重さとは関係ないよ",
+    "affirmed": "、よ"
+   },
+   "levels": {
+    "air_resistance": "none",
+    "same_without_air": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "air_resistance",
+     "found": [],
+     "missing": [
+      "空気",
+      "落ちるのをじゃまする（抵抗）"
+     ]
+    },
+    {
+     "criterion_id": "same_without_air",
+     "found": [],
+     "missing": [
+      "空気の影響をなくした証拠（真空・月・同じ形）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci9_falling",
+   "text": "空気も関係なかったよ",
+   "said": {
+    "stated": "空気も関係なかったよ",
+    "affirmed": "、たよ"
+   },
+   "levels": {
+    "air_resistance": "none",
+    "same_without_air": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "air_resistance",
+     "found": [],
+     "missing": [
+      "空気",
+      "落ちるのをじゃまする（抵抗）"
+     ]
+    },
+    {
+     "criterion_id": "same_without_air",
+     "found": [],
+     "missing": [
+      "空気の影響をなくした証拠（真空・月・同じ形）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci9_falling",
+   "text": "なんで？って思うよね。空気の抵抗だよ",
+   "said": {
+    "stated": "なんで?って思うよね。空気の抵抗だよ",
+    "affirmed": "なんで?って思うよね。空気の抵抗だよ"
+   },
+   "levels": {
+    "air_resistance": "met",
+    "same_without_air": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "air_resistance",
+     "found": [
+      "空気",
+      "落ちるのをじゃまする（抵抗）"
+     ],
+     "missing": []
+    },
+    {
+     "criterion_id": "same_without_air",
+     "found": [],
+     "missing": [
+      "空気の影響をなくした証拠（真空・月・同じ形）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci6_plant",
+   "text": "葉っぱは土じゃなくて光で栄養を作る",
+   "said": {
+    "stated": "葉っぱは土じゃなくて光で栄養を作る",
+    "affirmed": "葉っぱは、光で栄養を作る"
+   },
+   "levels": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "leaf_makes_starch",
+     "found": [
+      "葉で",
+      "日光を使って",
+      "養分（でんぷん）を作る"
+     ],
+     "missing": []
+    },
+    {
+     "criterion_id": "evidence_starch",
+     "found": [],
+     "missing": [
+      "確かめた証拠（ヨウ素液・土の重さが減らない）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci6_plant",
+   "text": "光合成とは何か知ってる？",
+   "said": {
+    "stated": "",
+    "affirmed": ""
+   },
+   "levels": {
+    "leaf_makes_starch": "none",
+    "evidence_starch": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "leaf_makes_starch",
+     "found": [],
+     "missing": [
+      "葉で",
+      "日光を使って",
+      "養分（でんぷん）を作る"
+     ]
+    },
+    {
+     "criterion_id": "evidence_starch",
+     "found": [],
+     "missing": [
+      "確かめた証拠（ヨウ素液・土の重さが減らない）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "sci6_plant",
+   "text": "でんぷんは根ではありません。葉で日光を使って作ります",
+   "said": {
+    "stated": "でんぷんは根ではありません。葉で日光を使って作ります",
+    "affirmed": "でんぷんは、。葉で日光を使って作ります"
+   },
+   "levels": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "leaf_makes_starch",
+     "found": [
+      "葉で",
+      "日光を使って",
+      "養分（でんぷん）を作る"
+     ],
+     "missing": []
+    },
+    {
+     "criterion_id": "evidence_starch",
+     "found": [],
+     "missing": [
+      "確かめた証拠（ヨウ素液・土の重さが減らない）"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
+   "text": "なんで大きくなるかっていうと、1/2が4こ入るから",
+   "said": {
+    "stated": "なんで大きくなるかっていうと、1/2が4こ入るから",
+    "affirmed": "なんで大きくなるかっていうと、1/2が4こ入るから"
+   },
+   "levels": {
+    "why_bigger": "met",
+    "why_reciprocal": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [
+      "数える考え方（いくつ入るか・〜こ分）",
+      "わる数（1/2）をひとまとまりとして見る"
+     ],
+     "missing": []
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [],
+     "missing": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない",
+      "わる数を 1 にする"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
+   "text": "逆数って？",
+   "said": {
+    "stated": "",
+    "affirmed": ""
+   },
+   "levels": {
+    "why_bigger": "none",
+    "why_reciprocal": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [],
+     "missing": [
+      "数える考え方（いくつ入るか・〜こ分）",
+      "わる数（1/2）をひとまとまりとして見る"
+     ]
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [],
+     "missing": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない",
+      "わる数を 1 にする"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
+   "text": "どうしてひっくり返すんだろう",
+   "said": {
+    "stated": "",
+    "affirmed": ""
+   },
+   "levels": {
+    "why_bigger": "none",
+    "why_reciprocal": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [],
+     "missing": [
+      "数える考え方（いくつ入るか・〜こ分）",
+      "わる数（1/2）をひとまとまりとして見る"
+     ]
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [],
+     "missing": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない",
+      "わる数を 1 にする"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
+   "text": "2の中に1/2ってなんこ入る？4こだよ",
+   "said": {
+    "stated": "2の中に1/2ってなんこ入る?4こだよ",
+    "affirmed": "2の中に1/2ってなんこ入る?4こだよ"
+   },
+   "levels": {
+    "why_bigger": "met",
+    "why_reciprocal": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [
+      "数える考え方（いくつ入るか・〜こ分）",
+      "わる数（1/2）をひとまとまりとして見る"
+     ],
+     "missing": []
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [],
+     "missing": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない",
+      "わる数を 1 にする"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
+   "text": "ひっくり返すばかりじゃなくて、両方に同じ数をかけて1にするんだよ",
+   "said": {
+    "stated": "ひっくり返すばかりじゃなくて、両方に同じ数をかけて1にするんだよ",
+    "affirmed": "ひっくり返すばかりじゃなくて、両方に同じ数をかけて1にするんだよ"
+   },
+   "levels": {
+    "why_bigger": "none",
+    "why_reciprocal": "partial"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [],
+     "missing": [
+      "数える考え方（いくつ入るか・〜こ分）",
+      "わる数（1/2）をひとまとまりとして見る"
+     ]
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない"
+     ],
+     "missing": [
+      "わる数を 1 にする"
+     ]
+    }
+   ]
+  },
+  {
+   "unit_id": "math6_fraction_div",
+   "text": "1/2は　２じゃ　ないよ！！",
+   "said": {
+    "stated": "1/2は2じゃないよ!!",
+    "affirmed": "1/2は、よ!!"
+   },
+   "levels": {
+    "why_bigger": "none",
+    "why_reciprocal": "none"
+   },
+   "vague": [],
+   "clues": [
+    {
+     "criterion_id": "why_bigger",
+     "found": [
+      "わる数（1/2）をひとまとまりとして見る"
+     ],
+     "missing": [
+      "数える考え方（いくつ入るか・〜こ分）"
+     ]
+    },
+    {
+     "criterion_id": "why_reciprocal",
+     "found": [],
+     "missing": [
+      "わる数とわられる数の両方に同じ数をかけても答えは変わらない",
+      "わる数を 1 にする"
      ]
     }
    ]
@@ -4428,7 +5668,7 @@
      }
     },
     {
-     "utterance": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
+     "utterance": "ひっくり返すってどういうこと？",
      "response": {
       "reply": "うーん、それってどういうこと？ ぼくにもわかるように言ってよ。",
       "mood": "convinced",
@@ -4465,11 +5705,6 @@
           {
            "turn": 6,
            "text": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
-           "level": "met"
-          },
-          {
-           "turn": 17,
-           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
            "level": "met"
           }
          ]
@@ -4511,7 +5746,7 @@
      }
     },
     {
-     "utterance": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
+     "utterance": "なんで逆数をかけるの？",
      "response": {
       "reply": "ちょっと話がむずかしいなあ。例を出して教えてくれる？",
       "mood": "convinced",
@@ -4548,16 +5783,6 @@
           {
            "turn": 6,
            "text": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
-           "level": "met"
-          },
-          {
-           "turn": 17,
-           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
-           "level": "met"
-          },
-          {
-           "turn": 18,
-           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
            "level": "met"
           }
          ]
@@ -4599,7 +5824,7 @@
      }
     },
     {
-     "utterance": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
+     "utterance": "4になるのはなんで？",
      "response": {
       "reply": "うーん、それってどういうこと？ ぼくにもわかるように言ってよ。",
       "mood": "convinced",
@@ -4636,21 +5861,6 @@
           {
            "turn": 6,
            "text": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
-           "level": "met"
-          },
-          {
-           "turn": 17,
-           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
-           "level": "met"
-          },
-          {
-           "turn": 18,
-           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
-           "level": "met"
-          },
-          {
-           "turn": 19,
-           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
            "level": "met"
           }
          ]
@@ -4692,7 +5902,7 @@
      }
     },
     {
-     "utterance": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+     "utterance": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
      "response": {
       "reply": "ちょっと話がむずかしいなあ。例を出して教えてくれる？",
       "mood": "convinced",
@@ -4732,23 +5942,8 @@
            "level": "met"
           },
           {
-           "turn": 17,
-           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
-           "level": "met"
-          },
-          {
-           "turn": 18,
-           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
-           "level": "met"
-          },
-          {
-           "turn": 19,
-           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
-           "level": "met"
-          },
-          {
            "turn": 20,
-           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
            "level": "met"
           }
          ]
@@ -4790,7 +5985,7 @@
      }
     },
     {
-     "utterance": "大きくなっていいんだよ。4が正解",
+     "utterance": "同じ数をかけて1にするんじゃなくて、ひっくり返すだけだよ",
      "response": {
       "reply": "うーん、それってどういうこと？ ぼくにもわかるように言ってよ。",
       "mood": "convinced",
@@ -4830,23 +6025,8 @@
            "level": "met"
           },
           {
-           "turn": 17,
-           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
-           "level": "met"
-          },
-          {
-           "turn": 18,
-           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
-           "level": "met"
-          },
-          {
-           "turn": 19,
-           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
-           "level": "met"
-          },
-          {
            "turn": 20,
-           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
            "level": "met"
           }
          ]
@@ -4888,7 +6068,7 @@
      }
     },
     {
-     "utterance": "半分にするのはかけ算のほうだよ",
+     "utterance": "答えは1じゃなくて4だよ",
      "response": {
       "reply": "ちょっと話がむずかしいなあ。例を出して教えてくれる？",
       "mood": "convinced",
@@ -4928,23 +6108,8 @@
            "level": "met"
           },
           {
-           "turn": 17,
-           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
-           "level": "met"
-          },
-          {
-           "turn": 18,
-           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
-           "level": "met"
-          },
-          {
-           "turn": 19,
-           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
-           "level": "met"
-          },
-          {
            "turn": 20,
-           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
            "level": "met"
           }
          ]
@@ -4986,7 +6151,7 @@
      }
     },
     {
-     "utterance": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
+     "utterance": "半分にするんじゃないよ",
      "response": {
       "reply": "うーん、それってどういうこと？ ぼくにもわかるように言ってよ。",
       "mood": "convinced",
@@ -5026,23 +6191,8 @@
            "level": "met"
           },
           {
-           "turn": 17,
-           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
-           "level": "met"
-          },
-          {
-           "turn": 18,
-           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
-           "level": "met"
-          },
-          {
-           "turn": 19,
-           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
-           "level": "met"
-          },
-          {
            "turn": 20,
-           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
            "level": "met"
           }
          ]
@@ -5063,11 +6213,6 @@
           {
            "turn": 12,
            "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
-           "level": "met"
-          },
-          {
-           "turn": 23,
-           "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
            "level": "met"
           }
          ]
@@ -5089,7 +6234,7 @@
      }
     },
     {
-     "utterance": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
+     "utterance": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
      "response": {
       "reply": "ちょっと話がむずかしいなあ。例を出して教えてくれる？",
       "mood": "convinced",
@@ -5129,23 +6274,13 @@
            "level": "met"
           },
           {
-           "turn": 17,
-           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
-           "level": "met"
-          },
-          {
-           "turn": 18,
-           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
-           "level": "met"
-          },
-          {
-           "turn": 19,
-           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
-           "level": "met"
-          },
-          {
            "turn": 20,
-           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 24,
+           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
            "level": "met"
           }
          ]
@@ -5166,16 +6301,6 @@
           {
            "turn": 12,
            "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
-           "level": "met"
-          },
-          {
-           "turn": 23,
-           "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
-           "level": "met"
-          },
-          {
-           "turn": 24,
-           "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
            "level": "met"
           }
          ]
@@ -5197,7 +6322,7 @@
      }
     },
     {
-     "utterance": "ひっくり返してかけるのは、そうすると計算が簡単になるから",
+     "utterance": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
      "response": {
       "reply": "うーん、それってどういうこと？ ぼくにもわかるように言ってよ。",
       "mood": "convinced",
@@ -5237,23 +6362,18 @@
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 20,
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 24,
            "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
            "level": "met"
           },
           {
-           "turn": 18,
+           "turn": 25,
            "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
-           "level": "met"
-          },
-          {
-           "turn": 19,
-           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
-           "level": "met"
-          },
-          {
-           "turn": 20,
-           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
            "level": "met"
           }
          ]
@@ -5274,16 +6394,6 @@
           {
            "turn": 12,
            "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
-           "level": "met"
-          },
-          {
-           "turn": 23,
-           "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
-           "level": "met"
-          },
-          {
-           "turn": 24,
-           "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
            "level": "met"
           }
          ]
@@ -5305,7 +6415,7 @@
      }
     },
     {
-     "utterance": "逆数って何？",
+     "utterance": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
      "response": {
       "reply": "ちょっと話がむずかしいなあ。例を出して教えてくれる？",
       "mood": "convinced",
@@ -5345,23 +6455,23 @@
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 20,
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 24,
            "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
            "level": "met"
           },
           {
-           "turn": 18,
+           "turn": 25,
            "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
            "level": "met"
           },
           {
-           "turn": 19,
+           "turn": 26,
            "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
-           "level": "met"
-          },
-          {
-           "turn": 20,
-           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
            "level": "met"
           }
          ]
@@ -5382,16 +6492,6 @@
           {
            "turn": 12,
            "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
-           "level": "met"
-          },
-          {
-           "turn": 23,
-           "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
-           "level": "met"
-          },
-          {
-           "turn": 24,
-           "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
            "level": "met"
           }
          ]
@@ -5413,7 +6513,7 @@
      }
     },
     {
-     "utterance": "しらない",
+     "utterance": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
      "response": {
       "reply": "うーん、それってどういうこと？ ぼくにもわかるように言ってよ。",
       "mood": "convinced",
@@ -5453,22 +6553,27 @@
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 20,
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 24,
            "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
            "level": "met"
           },
           {
-           "turn": 18,
+           "turn": 25,
            "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
            "level": "met"
           },
           {
-           "turn": 19,
+           "turn": 26,
            "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
            "level": "met"
           },
           {
-           "turn": 20,
+           "turn": 27,
            "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
            "level": "met"
           }
@@ -5491,16 +6596,6 @@
            "turn": 12,
            "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
            "level": "met"
-          },
-          {
-           "turn": 23,
-           "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
-           "level": "met"
-          },
-          {
-           "turn": 24,
-           "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
-           "level": "met"
           }
          ]
         }
@@ -5521,7 +6616,7 @@
      }
     },
     {
-     "utterance": "ばーか",
+     "utterance": "大きくなっていいんだよ。4が正解",
      "response": {
       "reply": "ちょっと話がむずかしいなあ。例を出して教えてくれる？",
       "mood": "convinced",
@@ -5561,22 +6656,27 @@
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 20,
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 24,
            "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
            "level": "met"
           },
           {
-           "turn": 18,
+           "turn": 25,
            "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
            "level": "met"
           },
           {
-           "turn": 19,
+           "turn": 26,
            "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
            "level": "met"
           },
           {
-           "turn": 20,
+           "turn": 27,
            "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
            "level": "met"
           }
@@ -5599,16 +6699,6 @@
            "turn": 12,
            "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
            "level": "met"
-          },
-          {
-           "turn": 23,
-           "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
-           "level": "met"
-          },
-          {
-           "turn": 24,
-           "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
-           "level": "met"
           }
          ]
         }
@@ -5629,7 +6719,7 @@
      }
     },
     {
-     "utterance": "たし算みたいなもんだよ",
+     "utterance": "半分にするのはかけ算のほうだよ",
      "response": {
       "reply": "うーん、それってどういうこと？ ぼくにもわかるように言ってよ。",
       "mood": "convinced",
@@ -5669,22 +6759,130 @@
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 20,
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 24,
            "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
            "level": "met"
           },
           {
-           "turn": 18,
+           "turn": 25,
            "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
            "level": "met"
           },
           {
-           "turn": 19,
+           "turn": 26,
            "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
            "level": "met"
           },
           {
+           "turn": 27,
+           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+           "level": "met"
+          }
+         ]
+        },
+        "why_reciprocal": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 10,
+           "text": "わる数とわられる数に同じ数をかけても答えは同じでしょ。1/2に2をかけたら1になるから、2×2になる",
+           "level": "met"
+          },
+          {
+           "turn": 11,
+           "text": "6÷2も12÷4も3だよね。両方に2をかけて、わる数を1にすると、1でわるのはそのままだから",
+           "level": "met"
+          },
+          {
+           "turn": 12,
+           "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [],
+       "child_turns": 29,
+       "stuck_turns": 19,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
+     "response": {
+      "reply": "ちょっと話がむずかしいなあ。例を出して教えてくれる？",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "why_bigger": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "2には1/2が4つあるよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "1/2が2つで1だから、2だと1/2が4つ分だよ",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "2Lのジュースを1/2Lずつコップに注いだら4杯できるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 4,
+           "text": "2を1/2ずつに区切ったら何個できる？ってことだよ",
+           "level": "met"
+          },
+          {
+           "turn": 5,
+           "text": "2÷1/2は、2の中に1/2がいくつあるかってこと",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
+           "level": "met"
+          },
+          {
            "turn": 20,
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 24,
+           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 25,
+           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
+           "level": "met"
+          },
+          {
+           "turn": 26,
+           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
+           "level": "met"
+          },
+          {
+           "turn": 27,
            "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
            "level": "met"
           }
@@ -5709,12 +6907,120 @@
            "level": "met"
           },
           {
-           "turn": 23,
+           "turn": 30,
            "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [],
+       "child_turns": 30,
+       "stuck_turns": 20,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
+     "response": {
+      "reply": "うーん、それってどういうこと？ ぼくにもわかるように言ってよ。",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "why_bigger": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "2には1/2が4つあるよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "1/2が2つで1だから、2だと1/2が4つ分だよ",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "2Lのジュースを1/2Lずつコップに注いだら4杯できるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 4,
+           "text": "2を1/2ずつに区切ったら何個できる？ってことだよ",
+           "level": "met"
+          },
+          {
+           "turn": 5,
+           "text": "2÷1/2は、2の中に1/2がいくつあるかってこと",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
+           "level": "met"
+          },
+          {
+           "turn": 20,
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
            "level": "met"
           },
           {
            "turn": 24,
+           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 25,
+           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
+           "level": "met"
+          },
+          {
+           "turn": 26,
+           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
+           "level": "met"
+          },
+          {
+           "turn": 27,
+           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+           "level": "met"
+          }
+         ]
+        },
+        "why_reciprocal": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 10,
+           "text": "わる数とわられる数に同じ数をかけても答えは同じでしょ。1/2に2をかけたら1になるから、2×2になる",
+           "level": "met"
+          },
+          {
+           "turn": 11,
+           "text": "6÷2も12÷4も3だよね。両方に2をかけて、わる数を1にすると、1でわるのはそのままだから",
+           "level": "met"
+          },
+          {
+           "turn": 12,
+           "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
+           "level": "met"
+          },
+          {
+           "turn": 30,
+           "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
+           "level": "met"
+          },
+          {
+           "turn": 31,
            "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
            "level": "met"
           }
@@ -5722,8 +7028,573 @@
         }
        },
        "vague_hits": [],
-       "child_turns": 29,
-       "stuck_turns": 19,
+       "child_turns": 31,
+       "stuck_turns": 21,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "ひっくり返してかけるのは、そうすると計算が簡単になるから",
+     "response": {
+      "reply": "ちょっと話がむずかしいなあ。例を出して教えてくれる？",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "why_bigger": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "2には1/2が4つあるよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "1/2が2つで1だから、2だと1/2が4つ分だよ",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "2Lのジュースを1/2Lずつコップに注いだら4杯できるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 4,
+           "text": "2を1/2ずつに区切ったら何個できる？ってことだよ",
+           "level": "met"
+          },
+          {
+           "turn": 5,
+           "text": "2÷1/2は、2の中に1/2がいくつあるかってこと",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
+           "level": "met"
+          },
+          {
+           "turn": 20,
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 24,
+           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 25,
+           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
+           "level": "met"
+          },
+          {
+           "turn": 26,
+           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
+           "level": "met"
+          },
+          {
+           "turn": 27,
+           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+           "level": "met"
+          }
+         ]
+        },
+        "why_reciprocal": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 10,
+           "text": "わる数とわられる数に同じ数をかけても答えは同じでしょ。1/2に2をかけたら1になるから、2×2になる",
+           "level": "met"
+          },
+          {
+           "turn": 11,
+           "text": "6÷2も12÷4も3だよね。両方に2をかけて、わる数を1にすると、1でわるのはそのままだから",
+           "level": "met"
+          },
+          {
+           "turn": 12,
+           "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
+           "level": "met"
+          },
+          {
+           "turn": 30,
+           "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
+           "level": "met"
+          },
+          {
+           "turn": 31,
+           "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [],
+       "child_turns": 32,
+       "stuck_turns": 22,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "逆数って何？",
+     "response": {
+      "reply": "うーん、それってどういうこと？ ぼくにもわかるように言ってよ。",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "why_bigger": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "2には1/2が4つあるよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "1/2が2つで1だから、2だと1/2が4つ分だよ",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "2Lのジュースを1/2Lずつコップに注いだら4杯できるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 4,
+           "text": "2を1/2ずつに区切ったら何個できる？ってことだよ",
+           "level": "met"
+          },
+          {
+           "turn": 5,
+           "text": "2÷1/2は、2の中に1/2がいくつあるかってこと",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
+           "level": "met"
+          },
+          {
+           "turn": 20,
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 24,
+           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 25,
+           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
+           "level": "met"
+          },
+          {
+           "turn": 26,
+           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
+           "level": "met"
+          },
+          {
+           "turn": 27,
+           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+           "level": "met"
+          }
+         ]
+        },
+        "why_reciprocal": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 10,
+           "text": "わる数とわられる数に同じ数をかけても答えは同じでしょ。1/2に2をかけたら1になるから、2×2になる",
+           "level": "met"
+          },
+          {
+           "turn": 11,
+           "text": "6÷2も12÷4も3だよね。両方に2をかけて、わる数を1にすると、1でわるのはそのままだから",
+           "level": "met"
+          },
+          {
+           "turn": 12,
+           "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
+           "level": "met"
+          },
+          {
+           "turn": 30,
+           "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
+           "level": "met"
+          },
+          {
+           "turn": 31,
+           "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [],
+       "child_turns": 33,
+       "stuck_turns": 23,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "しらない",
+     "response": {
+      "reply": "ちょっと話がむずかしいなあ。例を出して教えてくれる？",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "why_bigger": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "2には1/2が4つあるよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "1/2が2つで1だから、2だと1/2が4つ分だよ",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "2Lのジュースを1/2Lずつコップに注いだら4杯できるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 4,
+           "text": "2を1/2ずつに区切ったら何個できる？ってことだよ",
+           "level": "met"
+          },
+          {
+           "turn": 5,
+           "text": "2÷1/2は、2の中に1/2がいくつあるかってこと",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
+           "level": "met"
+          },
+          {
+           "turn": 20,
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 24,
+           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 25,
+           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
+           "level": "met"
+          },
+          {
+           "turn": 26,
+           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
+           "level": "met"
+          },
+          {
+           "turn": 27,
+           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+           "level": "met"
+          }
+         ]
+        },
+        "why_reciprocal": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 10,
+           "text": "わる数とわられる数に同じ数をかけても答えは同じでしょ。1/2に2をかけたら1になるから、2×2になる",
+           "level": "met"
+          },
+          {
+           "turn": 11,
+           "text": "6÷2も12÷4も3だよね。両方に2をかけて、わる数を1にすると、1でわるのはそのままだから",
+           "level": "met"
+          },
+          {
+           "turn": 12,
+           "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
+           "level": "met"
+          },
+          {
+           "turn": 30,
+           "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
+           "level": "met"
+          },
+          {
+           "turn": 31,
+           "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [],
+       "child_turns": 34,
+       "stuck_turns": 24,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "ばーか",
+     "response": {
+      "reply": "うーん、それってどういうこと？ ぼくにもわかるように言ってよ。",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "why_bigger": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "2には1/2が4つあるよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "1/2が2つで1だから、2だと1/2が4つ分だよ",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "2Lのジュースを1/2Lずつコップに注いだら4杯できるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 4,
+           "text": "2を1/2ずつに区切ったら何個できる？ってことだよ",
+           "level": "met"
+          },
+          {
+           "turn": 5,
+           "text": "2÷1/2は、2の中に1/2がいくつあるかってこと",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
+           "level": "met"
+          },
+          {
+           "turn": 20,
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 24,
+           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 25,
+           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
+           "level": "met"
+          },
+          {
+           "turn": 26,
+           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
+           "level": "met"
+          },
+          {
+           "turn": 27,
+           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+           "level": "met"
+          }
+         ]
+        },
+        "why_reciprocal": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 10,
+           "text": "わる数とわられる数に同じ数をかけても答えは同じでしょ。1/2に2をかけたら1になるから、2×2になる",
+           "level": "met"
+          },
+          {
+           "turn": 11,
+           "text": "6÷2も12÷4も3だよね。両方に2をかけて、わる数を1にすると、1でわるのはそのままだから",
+           "level": "met"
+          },
+          {
+           "turn": 12,
+           "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
+           "level": "met"
+          },
+          {
+           "turn": 30,
+           "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
+           "level": "met"
+          },
+          {
+           "turn": 31,
+           "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [],
+       "child_turns": 35,
+       "stuck_turns": 25,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "たし算みたいなもんだよ",
+     "response": {
+      "reply": "ちょっと話がむずかしいなあ。例を出して教えてくれる？",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "why_bigger": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "2には1/2が4つあるよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "1/2が2つで1だから、2だと1/2が4つ分だよ",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "2Lのジュースを1/2Lずつコップに注いだら4杯できるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 4,
+           "text": "2を1/2ずつに区切ったら何個できる？ってことだよ",
+           "level": "met"
+          },
+          {
+           "turn": 5,
+           "text": "2÷1/2は、2の中に1/2がいくつあるかってこと",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
+           "level": "met"
+          },
+          {
+           "turn": 20,
+           "text": "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 24,
+           "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 25,
+           "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
+           "level": "met"
+          },
+          {
+           "turn": 26,
+           "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
+           "level": "met"
+          },
+          {
+           "turn": 27,
+           "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+           "level": "met"
+          }
+         ]
+        },
+        "why_reciprocal": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 10,
+           "text": "わる数とわられる数に同じ数をかけても答えは同じでしょ。1/2に2をかけたら1になるから、2×2になる",
+           "level": "met"
+          },
+          {
+           "turn": 11,
+           "text": "6÷2も12÷4も3だよね。両方に2をかけて、わる数を1にすると、1でわるのはそのままだから",
+           "level": "met"
+          },
+          {
+           "turn": 12,
+           "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
+           "level": "met"
+          },
+          {
+           "turn": 30,
+           "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
+           "level": "met"
+          },
+          {
+           "turn": 31,
+           "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [],
+       "child_turns": 36,
+       "stuck_turns": 26,
        "convinced": true
       },
       "judgement": {
@@ -5739,7 +7610,7 @@
    ],
    "reflection": {
     "convinced": true,
-    "child_turns": 29,
+    "child_turns": 36,
     "good_points": [
      {
       "label": "わる数が 1 より小さいと答えが大きくなるわけ",
@@ -5764,7 +7635,7 @@
    },
    "record": {
     "student": "デモ（いま教えた人）",
-    "child_turns": 29,
+    "child_turns": 36,
     "convinced": true,
     "criteria": {
      "why_bigger": "partial",
@@ -5787,7 +7658,7 @@
     "unit_id": "math6_fraction_div",
     "n": 29,
     "convinced": 10,
-    "avg_turns_convinced": 8.3,
+    "avg_turns_convinced": 9.0,
     "criteria": [
      {
       "id": "why_reciprocal",
@@ -6090,7 +7961,7 @@
      },
      {
       "student": "デモ（いま教えた人）",
-      "child_turns": 29,
+      "child_turns": 36,
       "convinced": true,
       "stuck": [
        "わる数が 1 より小さいと答えが大きくなるわけ"
@@ -7996,6 +9867,315 @@
      }
     },
     {
+     "utterance": "光合成ってなに？",
+     "response": {
+      "reply": "それって、土を食べてるのとどうちがうの？",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "leaf_makes_starch": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "葉っぱが太陽の光を使って栄養を作ってるんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "植物は光合成で自分でごはんを作るの。葉で日光を浴びて",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "日光が当たった葉にでんぷんができる",
+           "level": "met"
+          },
+          {
+           "turn": 9,
+           "text": "光を当てなかった葉はでんぷんができなかったよ",
+           "level": "met"
+          }
+         ]
+        },
+        "evidence_starch": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 6,
+           "text": "葉にヨウ素液をつけたら青むらさきになったでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 7,
+           "text": "植木鉢の土の重さをはかっても、植物が大きくなってもほとんど減ってないんだよ",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 2,
+         "text": "植物は光合成で自分でごはんを作るの。葉で日光を浴びて"
+        },
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 4,
+         "text": "光合成だよ"
+        }
+       ],
+       "child_turns": 10,
+       "stuck_turns": 4,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "日光が当たった葉ででんぷんができるってどういうこと？",
+     "response": {
+      "reply": "うーん、どういうこと？ ぼくにもわかるように、たとえ話で言ってみて。",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "leaf_makes_starch": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "葉っぱが太陽の光を使って栄養を作ってるんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "植物は光合成で自分でごはんを作るの。葉で日光を浴びて",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "日光が当たった葉にでんぷんができる",
+           "level": "met"
+          },
+          {
+           "turn": 9,
+           "text": "光を当てなかった葉はでんぷんができなかったよ",
+           "level": "met"
+          }
+         ]
+        },
+        "evidence_starch": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 6,
+           "text": "葉にヨウ素液をつけたら青むらさきになったでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 7,
+           "text": "植木鉢の土の重さをはかっても、植物が大きくなってもほとんど減ってないんだよ",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 2,
+         "text": "植物は光合成で自分でごはんを作るの。葉で日光を浴びて"
+        },
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 4,
+         "text": "光合成だよ"
+        }
+       ],
+       "child_turns": 11,
+       "stuck_turns": 5,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "日光じゃなくて水だよ",
+     "response": {
+      "reply": "それって、土を食べてるのとどうちがうの？",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "leaf_makes_starch": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "葉っぱが太陽の光を使って栄養を作ってるんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "植物は光合成で自分でごはんを作るの。葉で日光を浴びて",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "日光が当たった葉にでんぷんができる",
+           "level": "met"
+          },
+          {
+           "turn": 9,
+           "text": "光を当てなかった葉はでんぷんができなかったよ",
+           "level": "met"
+          }
+         ]
+        },
+        "evidence_starch": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 6,
+           "text": "葉にヨウ素液をつけたら青むらさきになったでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 7,
+           "text": "植木鉢の土の重さをはかっても、植物が大きくなってもほとんど減ってないんだよ",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 2,
+         "text": "植物は光合成で自分でごはんを作るの。葉で日光を浴びて"
+        },
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 4,
+         "text": "光合成だよ"
+        }
+       ],
+       "child_turns": 12,
+       "stuck_turns": 6,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+     "response": {
+      "reply": "うーん、どういうこと？ ぼくにもわかるように、たとえ話で言ってみて。",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "leaf_makes_starch": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "葉っぱが太陽の光を使って栄養を作ってるんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "植物は光合成で自分でごはんを作るの。葉で日光を浴びて",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "日光が当たった葉にでんぷんができる",
+           "level": "met"
+          },
+          {
+           "turn": 9,
+           "text": "光を当てなかった葉はでんぷんができなかったよ",
+           "level": "met"
+          },
+          {
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          }
+         ]
+        },
+        "evidence_starch": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 6,
+           "text": "葉にヨウ素液をつけたら青むらさきになったでしょ",
+           "level": "met"
+          },
+          {
+           "turn": 7,
+           "text": "植木鉢の土の重さをはかっても、植物が大きくなってもほとんど減ってないんだよ",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 2,
+         "text": "植物は光合成で自分でごはんを作るの。葉で日光を浴びて"
+        },
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 4,
+         "text": "光合成だよ"
+        }
+       ],
+       "child_turns": 13,
+       "stuck_turns": 7,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
      "utterance": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
      "response": {
       "reply": "光合成って言葉は聞いたことあるよ。でも、それって何をすることなの？",
@@ -8026,7 +10206,12 @@
            "level": "met"
           },
           {
-           "turn": 10,
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 14,
            "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
            "level": "met"
           }
@@ -8064,12 +10249,12 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 10,
+         "turn": 14,
          "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
         }
        ],
-       "child_turns": 10,
-       "stuck_turns": 4,
+       "child_turns": 14,
+       "stuck_turns": 8,
        "convinced": true
       },
       "judgement": {
@@ -8115,12 +10300,17 @@
            "level": "met"
           },
           {
-           "turn": 10,
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 14,
            "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
            "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
            "level": "met"
           }
@@ -8158,12 +10348,12 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 10,
+         "turn": 14,
          "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
         }
        ],
-       "child_turns": 11,
-       "stuck_turns": 5,
+       "child_turns": 15,
+       "stuck_turns": 9,
        "convinced": true
       },
       "judgement": {
@@ -8207,17 +10397,22 @@
            "level": "met"
           },
           {
-           "turn": 10,
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 14,
            "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
            "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 16,
            "text": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
            "level": "met"
           }
@@ -8255,12 +10450,12 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 10,
+         "turn": 14,
          "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
         }
        ],
-       "child_turns": 12,
-       "stuck_turns": 6,
+       "child_turns": 16,
+       "stuck_turns": 10,
        "convinced": true
       },
       "judgement": {
@@ -8304,17 +10499,22 @@
            "level": "met"
           },
           {
-           "turn": 10,
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 14,
            "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
            "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 16,
            "text": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
            "level": "met"
           }
@@ -8352,12 +10552,12 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 10,
+         "turn": 14,
          "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
         }
        ],
-       "child_turns": 13,
-       "stuck_turns": 7,
+       "child_turns": 17,
+       "stuck_turns": 11,
        "convinced": true
       },
       "judgement": {
@@ -8401,17 +10601,22 @@
            "level": "met"
           },
           {
-           "turn": 10,
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 14,
            "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
            "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 16,
            "text": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
            "level": "met"
           }
@@ -8449,18 +10654,18 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 10,
+         "turn": 14,
          "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
         },
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 14,
+         "turn": 18,
          "text": "光合成っていうのをしてるんだよ"
         }
        ],
-       "child_turns": 14,
-       "stuck_turns": 8,
+       "child_turns": 18,
+       "stuck_turns": 12,
        "convinced": true
       },
       "judgement": {
@@ -8506,17 +10711,22 @@
            "level": "met"
           },
           {
-           "turn": 10,
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 14,
            "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
            "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 16,
            "text": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
            "level": "met"
           }
@@ -8554,18 +10764,18 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 10,
+         "turn": 14,
          "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
         },
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 14,
+         "turn": 18,
          "text": "光合成っていうのをしてるんだよ"
         }
        ],
-       "child_turns": 15,
-       "stuck_turns": 9,
+       "child_turns": 19,
+       "stuck_turns": 13,
        "convinced": true
       },
       "judgement": {
@@ -8609,17 +10819,22 @@
            "level": "met"
           },
           {
-           "turn": 10,
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 14,
            "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
            "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 16,
            "text": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
            "level": "met"
           }
@@ -8639,7 +10854,7 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 20,
            "text": "日光に当てた葉と当てない葉にヨウ素液をつけると、当てた方だけ色が変わる",
            "level": "met"
           }
@@ -8662,18 +10877,18 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 10,
+         "turn": 14,
          "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
         },
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 14,
+         "turn": 18,
          "text": "光合成っていうのをしてるんだよ"
         }
        ],
-       "child_turns": 16,
-       "stuck_turns": 10,
+       "child_turns": 20,
+       "stuck_turns": 14,
        "convinced": true
       },
       "judgement": {
@@ -8717,17 +10932,22 @@
            "level": "met"
           },
           {
-           "turn": 10,
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 14,
            "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
            "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 16,
            "text": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
            "level": "met"
           }
@@ -8747,12 +10967,12 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 20,
            "text": "日光に当てた葉と当てない葉にヨウ素液をつけると、当てた方だけ色が変わる",
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 21,
            "text": "鉢の土の重さは植物が育ってもほとんど変わらないんだよ",
            "level": "met"
           }
@@ -8775,18 +10995,18 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 10,
+         "turn": 14,
          "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
         },
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 14,
+         "turn": 18,
          "text": "光合成っていうのをしてるんだよ"
         }
        ],
-       "child_turns": 17,
-       "stuck_turns": 11,
+       "child_turns": 21,
+       "stuck_turns": 15,
        "convinced": true
       },
       "judgement": {
@@ -8830,17 +11050,22 @@
            "level": "met"
           },
           {
-           "turn": 10,
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 14,
            "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
            "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 16,
            "text": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
            "level": "met"
           }
@@ -8860,12 +11085,12 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 20,
            "text": "日光に当てた葉と当てない葉にヨウ素液をつけると、当てた方だけ色が変わる",
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 21,
            "text": "鉢の土の重さは植物が育ってもほとんど変わらないんだよ",
            "level": "met"
           }
@@ -8888,18 +11113,18 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 10,
+         "turn": 14,
          "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
         },
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 14,
+         "turn": 18,
          "text": "光合成っていうのをしてるんだよ"
         }
        ],
-       "child_turns": 18,
-       "stuck_turns": 12,
+       "child_turns": 22,
+       "stuck_turns": 16,
        "convinced": true
       },
       "judgement": {
@@ -8943,17 +11168,22 @@
            "level": "met"
           },
           {
-           "turn": 10,
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 14,
            "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
            "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 16,
            "text": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
            "level": "met"
           }
@@ -8973,17 +11203,17 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 20,
            "text": "日光に当てた葉と当てない葉にヨウ素液をつけると、当てた方だけ色が変わる",
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 21,
            "text": "鉢の土の重さは植物が育ってもほとんど変わらないんだよ",
            "level": "met"
           },
           {
-           "turn": 19,
+           "turn": 23,
            "text": "土を食べてたら土がなくなっちゃうでしょ。でも減らないじゃん",
            "level": "met"
           }
@@ -9006,18 +11236,18 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 10,
+         "turn": 14,
          "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
         },
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 14,
+         "turn": 18,
          "text": "光合成っていうのをしてるんだよ"
         }
        ],
-       "child_turns": 19,
-       "stuck_turns": 13,
+       "child_turns": 23,
+       "stuck_turns": 17,
        "convinced": true
       },
       "judgement": {
@@ -9061,17 +11291,22 @@
            "level": "met"
           },
           {
-           "turn": 10,
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 14,
            "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
            "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 16,
            "text": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
            "level": "met"
           }
@@ -9091,17 +11326,17 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 20,
            "text": "日光に当てた葉と当てない葉にヨウ素液をつけると、当てた方だけ色が変わる",
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 21,
            "text": "鉢の土の重さは植物が育ってもほとんど変わらないんだよ",
            "level": "met"
           },
           {
-           "turn": 19,
+           "turn": 23,
            "text": "土を食べてたら土がなくなっちゃうでしょ。でも減らないじゃん",
            "level": "met"
           }
@@ -9124,24 +11359,24 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 10,
+         "turn": 14,
          "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
         },
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 14,
+         "turn": 18,
          "text": "光合成っていうのをしてるんだよ"
         },
         {
          "pattern_id": "unsure",
          "label": "自信がない・あいまいな言い方",
-         "turn": 20,
+         "turn": 24,
          "text": "わかんない、たぶん土じゃない？"
         }
        ],
-       "child_turns": 20,
-       "stuck_turns": 14,
+       "child_turns": 24,
+       "stuck_turns": 18,
        "convinced": true
       },
       "judgement": {
@@ -9187,17 +11422,22 @@
            "level": "met"
           },
           {
-           "turn": 10,
+           "turn": 13,
+           "text": "栄養は土じゃなくて、葉っぱが日光で作るんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 14,
            "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
            "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 16,
            "text": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
            "level": "met"
           }
@@ -9217,17 +11457,17 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 20,
            "text": "日光に当てた葉と当てない葉にヨウ素液をつけると、当てた方だけ色が変わる",
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 21,
            "text": "鉢の土の重さは植物が育ってもほとんど変わらないんだよ",
            "level": "met"
           },
           {
-           "turn": 19,
+           "turn": 23,
            "text": "土を食べてたら土がなくなっちゃうでしょ。でも減らないじゃん",
            "level": "met"
           }
@@ -9250,24 +11490,24 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 10,
+         "turn": 14,
          "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない"
         },
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 14,
+         "turn": 18,
          "text": "光合成っていうのをしてるんだよ"
         },
         {
          "pattern_id": "unsure",
          "label": "自信がない・あいまいな言い方",
-         "turn": 20,
+         "turn": 24,
          "text": "わかんない、たぶん土じゃない？"
         }
        ],
-       "child_turns": 21,
-       "stuck_turns": 15,
+       "child_turns": 25,
+       "stuck_turns": 19,
        "convinced": true
       },
       "judgement": {
@@ -9283,7 +11523,7 @@
    ],
    "reflection": {
     "convinced": true,
-    "child_turns": 21,
+    "child_turns": 25,
     "good_points": [
      {
       "label": "養分（でんぷん）は葉で日光を使って作られる",
@@ -9326,7 +11566,7 @@
    },
    "record": {
     "student": "デモ（いま教えた人）",
-    "child_turns": 21,
+    "child_turns": 25,
     "convinced": true,
     "criteria": {
      "leaf_makes_starch": "partial",
@@ -9352,7 +11592,7 @@
     "unit_id": "sci6_plant",
     "n": 29,
     "convinced": 11,
-    "avg_turns_convinced": 7.3,
+    "avg_turns_convinced": 7.6,
     "criteria": [
      {
       "id": "evidence_starch",
@@ -9657,7 +11897,7 @@
      },
      {
       "student": "デモ（いま教えた人）",
-      "child_turns": 21,
+      "child_turns": 25,
       "convinced": true,
       "stuck": [
        "養分（でんぷん）は葉で日光を使って作られる"
@@ -11556,7 +13796,7 @@
      }
     },
     {
-     "utterance": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
+     "utterance": "空気の抵抗ってなに？",
      "response": {
       "reply": "ふーん……それで？ もう少し具体的に言ってくれないとわからないな。",
       "mood": "convinced",
@@ -11578,11 +13818,6 @@
           {
            "turn": 3,
            "text": "空気の抵抗だよ",
-           "level": "met"
-          },
-          {
-           "turn": 11,
-           "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
            "level": "met"
           }
          ]
@@ -11631,7 +13866,7 @@
      }
     },
     {
-     "utterance": "空気が下から押し返してるから羽はふわふわ落ちる",
+     "utterance": "どうして同時に落ちるの？",
      "response": {
       "reply": "うーん、ピンとこない。例えばどういうこと？",
       "mood": "convinced",
@@ -11653,16 +13888,6 @@
           {
            "turn": 3,
            "text": "空気の抵抗だよ",
-           "level": "met"
-          },
-          {
-           "turn": 11,
-           "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
-           "level": "met"
-          },
-          {
-           "turn": 12,
-           "text": "空気が下から押し返してるから羽はふわふわ落ちる",
            "level": "met"
           }
          ]
@@ -11711,7 +13936,7 @@
      }
     },
     {
-     "utterance": "パラシュートと同じで空気の抵抗を受けてる",
+     "utterance": "空気の抵抗じゃないよ",
      "response": {
       "reply": "ふーん……それで？ もう少し具体的に言ってくれないとわからないな。",
       "mood": "convinced",
@@ -11733,21 +13958,6 @@
           {
            "turn": 3,
            "text": "空気の抵抗だよ",
-           "level": "met"
-          },
-          {
-           "turn": 11,
-           "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
-           "level": "met"
-          },
-          {
-           "turn": 12,
-           "text": "空気が下から押し返してるから羽はふわふわ落ちる",
-           "level": "met"
-          },
-          {
-           "turn": 13,
-           "text": "パラシュートと同じで空気の抵抗を受けてる",
            "level": "met"
           }
          ]
@@ -11796,7 +14006,7 @@
      }
     },
     {
-     "utterance": "羽は軽いから遅いんだよ",
+     "utterance": "空気の抵抗は関係ないよ",
      "response": {
       "reply": "うーん、ピンとこない。例えばどういうこと？",
       "mood": "convinced",
@@ -11818,21 +14028,6 @@
           {
            "turn": 3,
            "text": "空気の抵抗だよ",
-           "level": "met"
-          },
-          {
-           "turn": 11,
-           "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
-           "level": "met"
-          },
-          {
-           "turn": 12,
-           "text": "空気が下から押し返してるから羽はふわふわ落ちる",
-           "level": "met"
-          },
-          {
-           "turn": 13,
-           "text": "パラシュートと同じで空気の抵抗を受けてる",
            "level": "met"
           }
          ]
@@ -11881,7 +14076,7 @@
      }
     },
     {
-     "utterance": "羽は形が広いからだよ",
+     "utterance": "重さじゃなくて空気の抵抗のせいだよ",
      "response": {
       "reply": "ふーん……それで？ もう少し具体的に言ってくれないとわからないな。",
       "mood": "convinced",
@@ -11906,18 +14101,8 @@
            "level": "met"
           },
           {
-           "turn": 11,
-           "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
-           "level": "met"
-          },
-          {
-           "turn": 12,
-           "text": "空気が下から押し返してるから羽はふわふわ落ちる",
-           "level": "met"
-          },
-          {
-           "turn": 13,
-           "text": "パラシュートと同じで空気の抵抗を受けてる",
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
            "level": "met"
           }
          ]
@@ -11966,6 +14151,546 @@
      }
     },
     {
+     "utterance": "空気の抵抗だけじゃなくて、形も関係あるよ",
+     "response": {
+      "reply": "うーん、ピンとこない。例えばどういうこと？",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "air_resistance": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "羽は空気にじゃまされてゆっくりになるんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "羽は広がってて風を受けるから遅いの",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "空気の抵抗だよ",
+           "level": "met"
+          },
+          {
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          }
+         ]
+        },
+        "same_without_air": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 5,
+           "text": "空気を抜いた筒の中だと羽と鉄球が同時に落ちる動画を見たよ",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "アポロの宇宙飛行士が月でハンマーと羽を落としたら一緒に落ちたんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 7,
+           "text": "紙を丸めたら本と同じくらいの速さで落ちたよ",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 9,
+         "text": "重力のせいだよ"
+        }
+       ],
+       "child_turns": 16,
+       "stuck_turns": 11,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
+     "response": {
+      "reply": "ふーん……それで？ もう少し具体的に言ってくれないとわからないな。",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "air_resistance": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "羽は空気にじゃまされてゆっくりになるんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "羽は広がってて風を受けるから遅いの",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "空気の抵抗だよ",
+           "level": "met"
+          },
+          {
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          },
+          {
+           "turn": 17,
+           "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
+           "level": "met"
+          }
+         ]
+        },
+        "same_without_air": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 5,
+           "text": "空気を抜いた筒の中だと羽と鉄球が同時に落ちる動画を見たよ",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "アポロの宇宙飛行士が月でハンマーと羽を落としたら一緒に落ちたんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 7,
+           "text": "紙を丸めたら本と同じくらいの速さで落ちたよ",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 9,
+         "text": "重力のせいだよ"
+        }
+       ],
+       "child_turns": 17,
+       "stuck_turns": 12,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "空気が下から押し返してるから羽はふわふわ落ちる",
+     "response": {
+      "reply": "うーん、ピンとこない。例えばどういうこと？",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "air_resistance": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "羽は空気にじゃまされてゆっくりになるんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "羽は広がってて風を受けるから遅いの",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "空気の抵抗だよ",
+           "level": "met"
+          },
+          {
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          },
+          {
+           "turn": 17,
+           "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 18,
+           "text": "空気が下から押し返してるから羽はふわふわ落ちる",
+           "level": "met"
+          }
+         ]
+        },
+        "same_without_air": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 5,
+           "text": "空気を抜いた筒の中だと羽と鉄球が同時に落ちる動画を見たよ",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "アポロの宇宙飛行士が月でハンマーと羽を落としたら一緒に落ちたんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 7,
+           "text": "紙を丸めたら本と同じくらいの速さで落ちたよ",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 9,
+         "text": "重力のせいだよ"
+        }
+       ],
+       "child_turns": 18,
+       "stuck_turns": 13,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "パラシュートと同じで空気の抵抗を受けてる",
+     "response": {
+      "reply": "ふーん……それで？ もう少し具体的に言ってくれないとわからないな。",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "air_resistance": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "羽は空気にじゃまされてゆっくりになるんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "羽は広がってて風を受けるから遅いの",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "空気の抵抗だよ",
+           "level": "met"
+          },
+          {
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          },
+          {
+           "turn": 17,
+           "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 18,
+           "text": "空気が下から押し返してるから羽はふわふわ落ちる",
+           "level": "met"
+          },
+          {
+           "turn": 19,
+           "text": "パラシュートと同じで空気の抵抗を受けてる",
+           "level": "met"
+          }
+         ]
+        },
+        "same_without_air": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 5,
+           "text": "空気を抜いた筒の中だと羽と鉄球が同時に落ちる動画を見たよ",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "アポロの宇宙飛行士が月でハンマーと羽を落としたら一緒に落ちたんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 7,
+           "text": "紙を丸めたら本と同じくらいの速さで落ちたよ",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 9,
+         "text": "重力のせいだよ"
+        }
+       ],
+       "child_turns": 19,
+       "stuck_turns": 14,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "羽は軽いから遅いんだよ",
+     "response": {
+      "reply": "うーん、ピンとこない。例えばどういうこと？",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "air_resistance": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "羽は空気にじゃまされてゆっくりになるんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "羽は広がってて風を受けるから遅いの",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "空気の抵抗だよ",
+           "level": "met"
+          },
+          {
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          },
+          {
+           "turn": 17,
+           "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 18,
+           "text": "空気が下から押し返してるから羽はふわふわ落ちる",
+           "level": "met"
+          },
+          {
+           "turn": 19,
+           "text": "パラシュートと同じで空気の抵抗を受けてる",
+           "level": "met"
+          }
+         ]
+        },
+        "same_without_air": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 5,
+           "text": "空気を抜いた筒の中だと羽と鉄球が同時に落ちる動画を見たよ",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "アポロの宇宙飛行士が月でハンマーと羽を落としたら一緒に落ちたんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 7,
+           "text": "紙を丸めたら本と同じくらいの速さで落ちたよ",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 9,
+         "text": "重力のせいだよ"
+        }
+       ],
+       "child_turns": 20,
+       "stuck_turns": 15,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
+     "utterance": "羽は形が広いからだよ",
+     "response": {
+      "reply": "ふーん……それで？ もう少し具体的に言ってくれないとわからないな。",
+      "mood": "convinced",
+      "state": {
+       "criteria": {
+        "air_resistance": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 1,
+           "text": "羽は空気にじゃまされてゆっくりになるんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 2,
+           "text": "羽は広がってて風を受けるから遅いの",
+           "level": "met"
+          },
+          {
+           "turn": 3,
+           "text": "空気の抵抗だよ",
+           "level": "met"
+          },
+          {
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          },
+          {
+           "turn": 17,
+           "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 18,
+           "text": "空気が下から押し返してるから羽はふわふわ落ちる",
+           "level": "met"
+          },
+          {
+           "turn": 19,
+           "text": "パラシュートと同じで空気の抵抗を受けてる",
+           "level": "met"
+          }
+         ]
+        },
+        "same_without_air": {
+         "status": "met",
+         "evidence": [
+          {
+           "turn": 5,
+           "text": "空気を抜いた筒の中だと羽と鉄球が同時に落ちる動画を見たよ",
+           "level": "met"
+          },
+          {
+           "turn": 6,
+           "text": "アポロの宇宙飛行士が月でハンマーと羽を落としたら一緒に落ちたんだよ",
+           "level": "met"
+          },
+          {
+           "turn": 7,
+           "text": "紙を丸めたら本と同じくらいの速さで落ちたよ",
+           "level": "met"
+          }
+         ]
+        }
+       },
+       "vague_hits": [
+        {
+         "pattern_id": "term_only",
+         "label": "用語だけで中身の説明がない",
+         "turn": 9,
+         "text": "重力のせいだよ"
+        }
+       ],
+       "child_turns": 21,
+       "stuck_turns": 16,
+       "convinced": true
+      },
+      "judgement": {
+       "newly_met": [],
+       "newly_partial": [],
+       "vague": []
+      },
+      "hint": null,
+      "clues": [],
+      "source": "mock"
+     }
+    },
+    {
      "utterance": "空気がない所だと羽も鉄の玉も同時に着地するよ",
      "response": {
       "reply": "うーん、ピンとこない。例えばどういうこと？",
@@ -11991,17 +14716,27 @@
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          },
+          {
+           "turn": 17,
            "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 18,
            "text": "空気が下から押し返してるから羽はふわふわ落ちる",
            "level": "met"
           },
           {
-           "turn": 13,
+           "turn": 19,
            "text": "パラシュートと同じで空気の抵抗を受けてる",
            "level": "met"
           }
@@ -12026,7 +14761,7 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 22,
            "text": "空気がない所だと羽も鉄の玉も同時に着地するよ",
            "level": "met"
           }
@@ -12041,8 +14776,8 @@
          "text": "重力のせいだよ"
         }
        ],
-       "child_turns": 16,
-       "stuck_turns": 11,
+       "child_turns": 22,
+       "stuck_turns": 17,
        "convinced": true
       },
       "judgement": {
@@ -12081,17 +14816,27 @@
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          },
+          {
+           "turn": 17,
            "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 18,
            "text": "空気が下から押し返してるから羽はふわふわ落ちる",
            "level": "met"
           },
           {
-           "turn": 13,
+           "turn": 19,
            "text": "パラシュートと同じで空気の抵抗を受けてる",
            "level": "met"
           }
@@ -12116,12 +14861,12 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 22,
            "text": "空気がない所だと羽も鉄の玉も同時に着地するよ",
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 23,
            "text": "月の上でハンマーと羽を落とす実験があって、同時に落ちたんだ",
            "level": "met"
           }
@@ -12136,8 +14881,8 @@
          "text": "重力のせいだよ"
         }
        ],
-       "child_turns": 17,
-       "stuck_turns": 12,
+       "child_turns": 23,
+       "stuck_turns": 18,
        "convinced": true
       },
       "judgement": {
@@ -12176,17 +14921,27 @@
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          },
+          {
+           "turn": 17,
            "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 18,
            "text": "空気が下から押し返してるから羽はふわふわ落ちる",
            "level": "met"
           },
           {
-           "turn": 13,
+           "turn": 19,
            "text": "パラシュートと同じで空気の抵抗を受けてる",
            "level": "met"
           }
@@ -12211,17 +14966,17 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 22,
            "text": "空気がない所だと羽も鉄の玉も同時に着地するよ",
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 23,
            "text": "月の上でハンマーと羽を落とす実験があって、同時に落ちたんだ",
            "level": "met"
           },
           {
-           "turn": 18,
+           "turn": 24,
            "text": "同じ大きさのボールなら、重くても軽くてもほとんど一緒に落ちるよ",
            "level": "met"
           }
@@ -12236,8 +14991,8 @@
          "text": "重力のせいだよ"
         }
        ],
-       "child_turns": 18,
-       "stuck_turns": 13,
+       "child_turns": 24,
+       "stuck_turns": 19,
        "convinced": true
       },
       "judgement": {
@@ -12276,17 +15031,27 @@
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          },
+          {
+           "turn": 17,
            "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 18,
            "text": "空気が下から押し返してるから羽はふわふわ落ちる",
            "level": "met"
           },
           {
-           "turn": 13,
+           "turn": 19,
            "text": "パラシュートと同じで空気の抵抗を受けてる",
            "level": "met"
           }
@@ -12311,22 +15076,22 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 22,
            "text": "空気がない所だと羽も鉄の玉も同時に着地するよ",
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 23,
            "text": "月の上でハンマーと羽を落とす実験があって、同時に落ちたんだ",
            "level": "met"
           },
           {
-           "turn": 18,
+           "turn": 24,
            "text": "同じ大きさのボールなら、重くても軽くてもほとんど一緒に落ちるよ",
            "level": "met"
           },
           {
-           "turn": 19,
+           "turn": 25,
            "text": "紙をくしゃくしゃに丸めて落とすと、教科書と同じくらいで落ちる",
            "level": "met"
           }
@@ -12341,8 +15106,8 @@
          "text": "重力のせいだよ"
         }
        ],
-       "child_turns": 19,
-       "stuck_turns": 14,
+       "child_turns": 25,
+       "stuck_turns": 20,
        "convinced": true
       },
       "judgement": {
@@ -12381,17 +15146,27 @@
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          },
+          {
+           "turn": 17,
            "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 18,
            "text": "空気が下から押し返してるから羽はふわふわ落ちる",
            "level": "met"
           },
           {
-           "turn": 13,
+           "turn": 19,
            "text": "パラシュートと同じで空気の抵抗を受けてる",
            "level": "met"
           }
@@ -12416,22 +15191,22 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 22,
            "text": "空気がない所だと羽も鉄の玉も同時に着地するよ",
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 23,
            "text": "月の上でハンマーと羽を落とす実験があって、同時に落ちたんだ",
            "level": "met"
           },
           {
-           "turn": 18,
+           "turn": 24,
            "text": "同じ大きさのボールなら、重くても軽くてもほとんど一緒に落ちるよ",
            "level": "met"
           },
           {
-           "turn": 19,
+           "turn": 25,
            "text": "紙をくしゃくしゃに丸めて落とすと、教科書と同じくらいで落ちる",
            "level": "met"
           }
@@ -12446,8 +15221,8 @@
          "text": "重力のせいだよ"
         }
        ],
-       "child_turns": 20,
-       "stuck_turns": 15,
+       "child_turns": 26,
+       "stuck_turns": 21,
        "convinced": true
       },
       "judgement": {
@@ -12486,17 +15261,27 @@
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          },
+          {
+           "turn": 17,
            "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 18,
            "text": "空気が下から押し返してるから羽はふわふわ落ちる",
            "level": "met"
           },
           {
-           "turn": 13,
+           "turn": 19,
            "text": "パラシュートと同じで空気の抵抗を受けてる",
            "level": "met"
           }
@@ -12521,22 +15306,22 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 22,
            "text": "空気がない所だと羽も鉄の玉も同時に着地するよ",
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 23,
            "text": "月の上でハンマーと羽を落とす実験があって、同時に落ちたんだ",
            "level": "met"
           },
           {
-           "turn": 18,
+           "turn": 24,
            "text": "同じ大きさのボールなら、重くても軽くてもほとんど一緒に落ちるよ",
            "level": "met"
           },
           {
-           "turn": 19,
+           "turn": 25,
            "text": "紙をくしゃくしゃに丸めて落とすと、教科書と同じくらいで落ちる",
            "level": "met"
           }
@@ -12553,12 +15338,12 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 21,
+         "turn": 27,
          "text": "重力が強いからでしょ"
         }
        ],
-       "child_turns": 21,
-       "stuck_turns": 16,
+       "child_turns": 27,
+       "stuck_turns": 22,
        "convinced": true
       },
       "judgement": {
@@ -12599,17 +15384,27 @@
            "level": "met"
           },
           {
-           "turn": 11,
+           "turn": 15,
+           "text": "重さじゃなくて空気の抵抗のせいだよ",
+           "level": "met"
+          },
+          {
+           "turn": 16,
+           "text": "空気の抵抗だけじゃなくて、形も関係あるよ",
+           "level": "met"
+          },
+          {
+           "turn": 17,
            "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
            "level": "met"
           },
           {
-           "turn": 12,
+           "turn": 18,
            "text": "空気が下から押し返してるから羽はふわふわ落ちる",
            "level": "met"
           },
           {
-           "turn": 13,
+           "turn": 19,
            "text": "パラシュートと同じで空気の抵抗を受けてる",
            "level": "met"
           }
@@ -12634,22 +15429,22 @@
            "level": "met"
           },
           {
-           "turn": 16,
+           "turn": 22,
            "text": "空気がない所だと羽も鉄の玉も同時に着地するよ",
            "level": "met"
           },
           {
-           "turn": 17,
+           "turn": 23,
            "text": "月の上でハンマーと羽を落とす実験があって、同時に落ちたんだ",
            "level": "met"
           },
           {
-           "turn": 18,
+           "turn": 24,
            "text": "同じ大きさのボールなら、重くても軽くてもほとんど一緒に落ちるよ",
            "level": "met"
           },
           {
-           "turn": 19,
+           "turn": 25,
            "text": "紙をくしゃくしゃに丸めて落とすと、教科書と同じくらいで落ちる",
            "level": "met"
           }
@@ -12666,12 +15461,12 @@
         {
          "pattern_id": "term_only",
          "label": "用語だけで中身の説明がない",
-         "turn": 21,
+         "turn": 27,
          "text": "重力が強いからでしょ"
         }
        ],
-       "child_turns": 22,
-       "stuck_turns": 17,
+       "child_turns": 28,
+       "stuck_turns": 23,
        "convinced": true
       },
       "judgement": {
@@ -12687,7 +15482,7 @@
    ],
    "reflection": {
     "convinced": true,
-    "child_turns": 22,
+    "child_turns": 28,
     "good_points": [
      {
       "label": "羽が遅いのは重さではなく空気の抵抗のため",
@@ -12721,7 +15516,7 @@
    },
    "record": {
     "student": "デモ（いま教えた人）",
-    "child_turns": 22,
+    "child_turns": 28,
     "convinced": true,
     "criteria": {
      "air_resistance": "partial",
@@ -12746,7 +15541,7 @@
     "unit_id": "sci9_falling",
     "n": 29,
     "convinced": 6,
-    "avg_turns_convinced": 8.3,
+    "avg_turns_convinced": 9.3,
     "criteria": [
      {
       "id": "same_without_air",
@@ -13058,7 +15853,7 @@
      },
      {
       "student": "デモ（いま教えた人）",
-      "child_turns": 22,
+      "child_turns": 28,
       "convinced": true,
       "stuck": [
        "羽が遅いのは重さではなく空気の抵抗のため"

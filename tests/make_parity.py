@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from app.config import Settings
-from app.dialogue import mock_clues, mock_evaluate, mock_turn, new_state
+from app.dialogue import mock_clues, mock_evaluate, mock_turn, new_state, understand
 from app.evaluation import load_cases
 from app.reflection import build_reflection
 from app.teacher import _load_class_data, session_to_record, summarize_records
@@ -21,6 +21,23 @@ FIXTURE = Path(__file__).resolve().parent / "fixtures" / "parity.json"
 SETTINGS = Settings(
     demo_mode="mock", gemini_model="", gemini_api_key=None, hint_after_stuck_turns=2
 )
+# 評価用の発話のほかに、質問・否定の規則の境目を Python と JS で突き合わせるための発話
+EDGE_TEXTS = [
+    ("sci9_falling", "空気の抵抗じゃない？"),
+    ("sci9_falling", "空気の抵抗なんじゃないかな"),
+    ("sci9_falling", "重さとは関係ないよ"),
+    ("sci9_falling", "空気も関係なかったよ"),
+    ("sci9_falling", "なんで？って思うよね。空気の抵抗だよ"),
+    ("sci6_plant", "葉っぱは土じゃなくて光で栄養を作る"),
+    ("sci6_plant", "光合成とは何か知ってる？"),
+    ("sci6_plant", "でんぷんは根ではありません。葉で日光を使って作ります"),
+    ("math6_fraction_div", "なんで大きくなるかっていうと、1/2が4こ入るから"),
+    ("math6_fraction_div", "逆数って？"),
+    ("math6_fraction_div", "どうしてひっくり返すんだろう"),
+    ("math6_fraction_div", "2の中に1/2ってなんこ入る？4こだよ"),
+    ("math6_fraction_div", "ひっくり返すばかりじゃなくて、両方に同じ数をかけて1にするんだよ"),
+    ("math6_fraction_div", "1/2は　２じゃ　ないよ！！"),
+]
 
 
 def _flows(unit_id: str, presets: list[str], free: list[str]) -> dict[str, list[str]]:
@@ -40,14 +57,16 @@ def build() -> dict[str, Any]:
     """
     units = load_units()
     cases = []
-    for case in load_cases():
-        unit = units[case["unit_id"]]
-        levels, vague = mock_evaluate(unit, case["text"])
-        clues = mock_clues(unit, new_state(unit), case["text"])
+    texts = [(c["unit_id"], c["text"]) for c in load_cases()] + EDGE_TEXTS
+    for unit_id, text in texts:
+        unit = units[unit_id]
+        levels, vague = mock_evaluate(unit, text)
+        clues = mock_clues(unit, new_state(unit), text)
         cases.append(
             {
                 "unit_id": unit.id,
-                "text": case["text"],
+                "text": text,
+                "said": understand(text)._asdict(),
                 "levels": levels,
                 "vague": vague,
                 "clues": [c.model_dump() for c in clues],

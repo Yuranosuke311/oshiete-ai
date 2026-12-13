@@ -1,7 +1,13 @@
+import re
+from pathlib import Path
+
+import pytest
 from fastapi.testclient import TestClient
 
-from app.evaluation import load_cases, score
+from app import dialogue
+from app.evaluation import load_cases, score, validate_case
 from app.main import app
+from app.units import get_unit
 from tests.make_parity import FIXTURE, build, dump
 
 client = TestClient(app)
@@ -81,3 +87,65 @@ def test_override_rejects_unknown_status():
 def test_parity_fixture_up_to_date():
     # 古いときは `uv run python -m tests.make_parity` で作り直し、node のテストも回す
     assert FIXTURE.read_text(encoding="utf-8") == dump(build())
+
+
+@pytest.mark.parametrize(
+    ("unit_id", "text"),
+    [
+        ("math6_fraction_div", "ひっくり返すってどういうこと？"),
+        ("math6_fraction_div", "なんで逆数をかけるの？"),
+        ("sci6_plant", "日光が当たった葉ででんぷんができるってどういうこと？"),
+        ("sci9_falling", "空気の抵抗ってなに？"),
+        ("sci9_falling", "空気の抵抗じゃないよ"),
+        ("sci9_falling", "空気の抵抗は関係ないよ"),
+        ("sci6_plant", "日光じゃなくて水だよ"),
+    ],
+)
+def test_questions_and_negations_are_not_explanations(unit_id, text):
+    levels, _ = dialogue.mock_evaluate(get_unit(unit_id), text)
+    assert set(levels.values()) == {"none"}
+
+
+@pytest.mark.parametrize(
+    ("unit_id", "text", "criterion", "level"),
+    [
+        # 否定のあとで言い直した説明・誤解を否定する説明・問いかけながらの説明は数える
+        ("sci9_falling", "重さじゃなくて空気の抵抗のせいだよ", "air_resistance", "met"),
+        ("sci9_falling", "空気の抵抗だけじゃなくて、形も関係あるよ", "air_resistance", "met"),
+        ("sci9_falling", "重さは関係ないよ", "same_without_air", "partial"),
+        (
+            "math6_fraction_div",
+            "1の中に1/2はいくつ入る？2こだよね。だから2の中には4こ入るんだよ",
+            "why_bigger",
+            "met",
+        ),
+    ],
+)
+def test_explanations_around_questions_and_negations_still_count(unit_id, text, criterion, level):
+    levels, _ = dialogue.mock_evaluate(get_unit(unit_id), text)
+    assert levels[criterion] == level
+
+
+def test_js_uses_same_question_and_negation_patterns():
+    js = (Path(__file__).resolve().parent.parent / "static" / "mock_api.js").read_text(
+        encoding="utf-8"
+    )
+    for pattern in (dialogue._NEGATION, dialogue._ASK_WHY, dialogue._ASK_END, dialogue._CLAUSE):
+        assert pattern.pattern in js, pattern.pattern
+    # ASK_MEANING は JS で2行に分けて書いているので、つなげて比べる
+    joined = "".join(re.findall(r'"([^"]*)"', js.split("const ASK_MEANING")[1].split(");")[0]))
+    assert joined == dialogue._ASK_MEANING.pattern
+
+
+def test_validate_case_rejects_typos():
+    ok = {"split": "test2", "unit_id": "sci9_falling", "text": "空気の抵抗", "expect": {}}
+    validate_case(ok)
+    for bad in (
+        {**ok, "unit_id": "nope"},
+        {**ok, "split": "test3"},
+        {**ok, "text": " "},
+        {**ok, "expect": {"air": "met"}},
+        {**ok, "expect": {"air_resistance": "ok"}},
+    ):
+        with pytest.raises(ValueError):
+            validate_case(bad)

@@ -22,9 +22,10 @@ const units = Object.fromEntries(
 const classData = readJson("samples/class_sessions.json");
 const parity = readJson("tests/fixtures/parity.json");
 
-test("発話ごとの判定と手がかりが Python と同じ", () => {
+test("発話ごとの質問・否定の除き方・判定・手がかりが Python と同じ", () => {
   for (const c of parity.cases) {
     const u = units[c.unit_id];
+    assert.deepEqual(M.understand(c.text), c.said, c.text);
     const { levels, vague } = M.mockEvaluate(u, c.text);
     assert.deepEqual(levels, c.levels, c.text);
     assert.deepEqual(vague, c.vague, c.text);

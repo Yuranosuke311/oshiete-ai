@@ -4,40 +4,77 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>おしえてAI</title>
+  <meta name="description" content="よくある誤解を持った生徒役のAIに、子どもが理由を説明して納得させる学習デモ。どの説明が効いたかを、ふりかえりと先生の画面で確かめられます。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="おしえてAI">
+  <meta property="og:title" content="おしえてAI：誤解した生徒役のAIに、理由を教えるデモ">
+  <meta property="og:description" content="よくある誤解を持った生徒役のAIに、子どもが理由を説明して納得させる学習デモ。どの説明が効いたかを、ふりかえりと先生の画面で確かめられます。">
+  <meta property="og:url" content="https://oshiete-ai.pages.dev/">
+  <meta property="og:image" content="https://oshiete-ai.pages.dev/static/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="生徒役のAI「ハルト」に分数のわり算の理由を説明している画面">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+  <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0..1,0">
-  <link rel="stylesheet" href="/static/m3-colors-kyoiku.css?v=7">
-  <link rel="stylesheet" href="/static/m3.css?v=7">
-  <link rel="stylesheet" href="/static/style.css?v=7">
+  <link rel="stylesheet" href="/static/m3-colors-kyoiku.css?v=8">
+  <link rel="stylesheet" href="/static/m3.css?v=8">
+  <link rel="stylesheet" href="/static/style.css?v=8">
 </head>
 <body>
   <header class="md-top-app-bar">
-    <span class="md-icon-btn" aria-hidden="true"><span class="material-symbols-outlined">school</span></span>
+    <span class="md-icon-btn" aria-hidden="true"><span class="material-symbols-outlined" aria-hidden="true">school</span></span>
     <h1 class="md-top-app-bar__title">おしえてAI</h1>
-    <span id="modeBadge" class="md-tag"><span class="material-symbols-outlined">science</span><span>モード</span></span>
+    <span id="modeBadge" class="md-tag"><span class="material-symbols-outlined" aria-hidden="true">science</span><span>モード</span></span>
   </header>
 
   <nav class="md-tabs steps" role="tablist" aria-label="デモの流れ">
-    <button class="md-tab md-state step" role="tab" aria-selected="true" data-step="select">単元をえらぶ</button>
-    <button class="md-tab md-state step" role="tab" aria-selected="false" data-step="teach" disabled>教える</button>
-    <button class="md-tab md-state step" role="tab" aria-selected="false" data-step="reflect" disabled>ふりかえり</button>
-    <button class="md-tab md-state step" role="tab" aria-selected="false" data-step="teacher">先生の画面</button>
+    <button id="tab-select" aria-controls="view-select" class="md-tab md-state step" role="tab" aria-selected="true" data-step="select">単元をえらぶ</button>
+    <button id="tab-teach" aria-controls="view-teach" class="md-tab md-state step" role="tab" aria-selected="false" data-step="teach" disabled>教える</button>
+    <button id="tab-reflect" aria-controls="view-reflect" class="md-tab md-state step" role="tab" aria-selected="false" data-step="reflect" disabled>ふりかえり</button>
+    <button id="tab-teacher" aria-controls="view-teacher" class="md-tab md-state step" role="tab" aria-selected="false" data-step="teacher">先生の画面</button>
   </nav>
 
   <main class="md-page">
     <!-- ① 単元選択 -->
-    <section id="view-select" class="view active md-stack">
+    <section id="view-select" class="view active md-stack" role="tabpanel" aria-labelledby="tab-select">
+      <div id="loadError" class="notice notice--error hidden" role="alert">
+        <span class="material-symbols-outlined" aria-hidden="true">error</span>
+        <div class="notice__text">
+          <div class="md-title-small">デモのデータを読み込めませんでした</div>
+          <div id="loadErrorText" class="md-body-medium"></div>
+        </div>
+        <button id="reloadBtn" class="md-btn md-btn--outlined md-state" type="button"><span class="material-symbols-outlined" aria-hidden="true">refresh</span>再読み込み</button>
+      </div>
+      <section class="intro" aria-labelledby="introTitle">
+        <h2 id="introTitle" class="md-headline-small" tabindex="-1">誤解している生徒役の AI に、理由を教えるデモ</h2>
+        <p class="md-body-large intro__lead">AI は「わり算なのに答えが大きくなるのはおかしい」のような、子どもによくある誤解を持っています。答えではなく<strong>理由</strong>を説明できたら、AI は納得します。</p>
+        <ol class="intro__steps md-body-medium" aria-label="30秒でできること">
+          <li><span class="intro__num" aria-hidden="true">1</span><span><strong>単元をえらぶ</strong><br><span class="md-on-surface-variant">生徒役が持っている誤解がわかります</span></span></li>
+          <li><span class="intro__num" aria-hidden="true">2</span><span><strong>理由を説明する</strong><br><span class="md-on-surface-variant">発話サンプルを押すだけでも試せます</span></span></li>
+          <li><span class="intro__num" aria-hidden="true">3</span><span><strong>ふりかえる</strong><br><span class="md-on-surface-variant">どの説明が効いたかを、発話つきで見られます</span></span></li>
+        </ol>
+        <div class="intro__actions">
+          <button id="quickStartBtn" class="md-btn md-btn--filled md-state" disabled><span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>まず分数のわり算で試す</button>
+          <span class="md-body-small md-on-surface-variant">30秒ほどで1回教えきれます</span>
+        </div>
+        <p id="privacyNote" class="intro__privacy md-body-small md-on-surface-variant hidden"><span class="material-symbols-outlined" aria-hidden="true">lock</span><span id="privacyText"></span></p>
+      </section>
       <div>
-        <h2 class="md-headline-small">どの単元で教えますか</h2>
-        <p class="md-body-medium md-on-surface-variant">よくある誤解を持った生徒役 AI に、理由を説明して納得してもらいます。</p>
+        <h3 class="md-title-large">どの単元で教えますか</h3>
+        <p class="md-body-medium md-on-surface-variant">ほかの単元もえらべます。えらぶと、生徒役の設定と納得する条件が出ます。</p>
       </div>
       <ul id="unitList" class="md-list unit-list" aria-label="単元"></ul>
 
       <section id="unitDetail" class="md-card md-card--outlined hidden">
         <div class="md-card__header">
-          <span class="material-symbols-outlined">co_present</span>
+          <span class="material-symbols-outlined" aria-hidden="true">co_present</span>
           <div>
             <h3 class="md-card__title">この生徒役 AI の設定</h3>
             <p class="md-card__subtitle">先生向けの情報です</p>
@@ -62,13 +99,14 @@
         <ul id="dCriteria" class="md-list"></ul>
         <p class="md-body-small md-on-surface-variant">AI は正解を自分から言いません。答え・用語・「ルールだから」だけでは納得せず、理由を聞き返します。進展がない発話が続くと、子どもにヒントを出します。</p>
         <div class="md-card__actions">
-          <button id="startBtn" class="md-btn md-btn--filled md-state"><span class="material-symbols-outlined">record_voice_over</span>この単元で教える</button>
+          <button id="startBtn" class="md-btn md-btn--filled md-state"><span class="material-symbols-outlined" aria-hidden="true">record_voice_over</span>この単元で教える</button>
         </div>
       </section>
     </section>
 
     <!-- ② 教える -->
-    <section id="view-teach" class="view">
+    <section id="view-teach" class="view" role="tabpanel" aria-labelledby="tab-teach">
+      <h2 id="teachTitle" class="visually-hidden" tabindex="-1">教える</h2>
       <div class="teach-layout">
         <section class="md-card md-card--outlined chat-panel">
           <div class="chat-head">
@@ -78,35 +116,35 @@
               <div id="tUnit" class="md-body-small md-on-surface-variant"></div>
             </div>
             <span id="tMood" class="md-tag" title="いまの表情"></span>
-            <button id="ttsToggle" class="md-chip md-state" aria-pressed="false"><span class="material-symbols-outlined">volume_up</span>読み上げ</button>
+            <button id="ttsToggle" class="md-chip md-state" aria-pressed="false"><span class="material-symbols-outlined" aria-hidden="true">volume_up</span>読み上げ</button>
           </div>
           <hr class="md-divider">
-          <div id="chatLog" class="chat-log" aria-live="polite"></div>
-          <div id="hintBox" class="notice notice--hint hidden"></div>
+          <div id="chatLog" class="chat-log" role="log" aria-live="polite" aria-label="会話"></div>
+          <div id="hintBox" class="notice notice--hint hidden" role="status"></div>
           <div id="convincedBox" class="notice notice--done hidden">
-            <span class="material-symbols-outlined">check_circle</span>
-            <span class="md-title-small notice__text">納得してくれました</span>
-            <button id="toReflectBtn" class="md-btn md-btn--filled md-state">ふりかえりを見る</button>
+            <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+            <span id="convincedText" class="md-title-small notice__text">納得してくれました</span>
+            <button id="toReflectBtn" aria-describedby="convincedText" class="md-btn md-btn--filled md-state">ふりかえりを見る</button>
           </div>
           <hr class="md-divider">
           <div class="composer">
-            <div class="md-label-medium md-on-surface-variant">発話サンプル（押すと送信します）。自分の言葉で書いても大丈夫です</div>
-            <div id="presetList" class="md-row preset-list"></div>
+            <div id="presetLabel" class="md-label-medium md-on-surface-variant">発話サンプル（押すと送信します）。自分の言葉で書いても大丈夫です</div>
+            <div id="presetList" class="md-row preset-list" role="group" aria-labelledby="presetLabel"></div>
             <form id="sayForm" class="say-row">
-              <button type="button" id="micBtn" class="md-icon-btn md-icon-btn--tonal md-state" aria-label="声で話す（ブラウザの音声認識）" title="声で話す（ブラウザの音声認識）"><span class="material-symbols-outlined">mic</span></button>
+              <button type="button" id="micBtn" class="md-icon-btn md-icon-btn--tonal md-state" aria-label="声で話す（ブラウザの音声認識）" title="声で話す（ブラウザの音声認識）"><span class="material-symbols-outlined" aria-hidden="true">mic</span></button>
               <input id="sayInput" class="md-field__input say-input" type="text" maxlength="500" placeholder="AI に説明してみよう（声でも、文字でも）" autocomplete="off" aria-label="説明を入力">
-              <button type="submit" class="md-icon-btn md-icon-btn--filled md-state" aria-label="話す" title="話す"><span class="material-symbols-outlined">send</span></button>
+              <button type="submit" class="md-icon-btn md-icon-btn--filled md-state" aria-label="話す" title="話す"><span class="material-symbols-outlined" aria-hidden="true">send</span></button>
             </form>
           </div>
         </section>
 
         <aside class="md-card md-card--outlined side-panel">
           <h3 class="md-title-medium"><span id="sName2"></span>のギモン</h3>
-          <ul id="meter" class="md-list meter"></ul>
+          <ul id="meter" class="md-list meter" aria-label="納得する条件の進み具合"></ul>
           <ul class="legend md-body-small md-on-surface-variant">
-            <li><span class="md-tag"><span class="material-symbols-outlined">radio_button_unchecked</span>まだ</span>まだ説明されていない</li>
-            <li><span class="md-tag md-tag--tertiary"><span class="material-symbols-outlined">pending</span>もう少し</span>答えや用語だけ</li>
-            <li><span class="md-tag md-tag--primary"><span class="material-symbols-outlined">check_circle</span>納得</span>理由まで説明できた</li>
+            <li><span class="md-tag"><span class="material-symbols-outlined" aria-hidden="true">radio_button_unchecked</span>まだ</span>まだ説明されていない</li>
+            <li><span class="md-tag md-tag--tertiary"><span class="material-symbols-outlined" aria-hidden="true">pending</span>もう少し</span>答えや用語だけ</li>
+            <li><span class="md-tag md-tag--primary"><span class="material-symbols-outlined" aria-hidden="true">check_circle</span>納得</span>理由まで説明できた</li>
           </ul>
           <hr class="md-divider">
           <details class="judge" open>
@@ -115,35 +153,35 @@
             <div id="clueBox" class="clues md-body-small"></div>
             <p id="judgeNote" class="md-body-small md-on-surface-variant judge-note hidden">このデモは、単元ごとに決めた「言葉の組み合わせ」で判定しています（Gemini は使っていません）。判定は目安です。ふりかえりの画面で先生が直せます。</p>
           </details>
-          <button id="finishBtn" class="md-btn md-btn--outlined md-state full-width"><span class="material-symbols-outlined">flag</span>ここで終えて、ふりかえる</button>
+          <button id="finishBtn" class="md-btn md-btn--outlined md-state full-width"><span class="material-symbols-outlined" aria-hidden="true">flag</span>ここで終えて、ふりかえる</button>
         </aside>
       </div>
     </section>
 
     <!-- ③ ふりかえり -->
-    <section id="view-reflect" class="view md-stack">
+    <section id="view-reflect" class="view md-stack" role="tabpanel" aria-labelledby="tab-reflect">
       <div>
-        <h2 class="md-headline-small">ふりかえり</h2>
+        <h2 class="md-headline-small" tabindex="-1">ふりかえり</h2>
         <p id="rSummary" class="md-body-large"></p>
       </div>
       <div class="reflect-grid">
         <section class="md-card md-card--outlined">
-          <div class="md-card__header"><span class="material-symbols-outlined icon-primary">thumb_up</span><h3 class="md-card__title">よかった説明</h3></div>
+          <div class="md-card__header"><span aria-hidden="true" class="material-symbols-outlined icon-primary">thumb_up</span><h3 class="md-card__title">よかった説明</h3></div>
           <ul id="rGood" class="md-list"></ul>
         </section>
         <section class="md-card md-card--outlined">
-          <div class="md-card__header"><span class="material-symbols-outlined icon-tertiary">help</span><h3 class="md-card__title">あいまいだったところ</h3></div>
+          <div class="md-card__header"><span aria-hidden="true" class="material-symbols-outlined icon-tertiary">help</span><h3 class="md-card__title">あいまいだったところ</h3></div>
           <ul id="rVague" class="md-list"></ul>
         </section>
       </div>
       <section id="rNotYetWrap" class="md-card md-card--outlined hidden">
-        <div class="md-card__header"><span class="material-symbols-outlined">pending_actions</span><h3 class="md-card__title">まだ説明できていないこと</h3></div>
+        <div class="md-card__header"><span class="material-symbols-outlined" aria-hidden="true">pending_actions</span><h3 class="md-card__title">まだ説明できていないこと</h3></div>
         <ul id="rNotYet" class="md-list"></ul>
       </section>
       <p class="md-body-small md-on-surface-variant">点数ではありません。どの発話からそう言えるかを示しているので、先生と一緒に見直してください。</p>
       <section class="md-card md-card--outlined">
         <div class="md-card__header">
-          <span class="material-symbols-outlined">fact_check</span>
+          <span class="material-symbols-outlined" aria-hidden="true">fact_check</span>
           <div>
             <h3 class="md-card__title">先生の確認</h3>
             <p class="md-card__subtitle">判定は目安です。会話を読んで違うと思ったら直してください。クラスの集計には直したあとの判定が入ります</p>
@@ -152,16 +190,16 @@
         <ul id="rCheck" class="md-list check-list"></ul>
       </section>
       <div class="md-row actions">
-        <button id="copyBtn" class="md-btn md-btn--text md-state"><span class="material-symbols-outlined">content_copy</span>この回の記録をコピー</button>
-        <button id="againBtn" class="md-btn md-btn--outlined md-state"><span class="material-symbols-outlined">replay</span>もう一度教える</button>
-        <button id="submitBtn" class="md-btn md-btn--filled md-state"><span class="material-symbols-outlined">groups</span>クラスの集計に加えて、先生の画面へ</button>
+        <button id="copyBtn" class="md-btn md-btn--text md-state"><span class="material-symbols-outlined" aria-hidden="true">content_copy</span>この回の記録をコピー</button>
+        <button id="againBtn" class="md-btn md-btn--outlined md-state"><span class="material-symbols-outlined" aria-hidden="true">replay</span>もう一度教える</button>
+        <button id="submitBtn" class="md-btn md-btn--filled md-state"><span class="material-symbols-outlined" aria-hidden="true">groups</span>クラスの集計に加えて、先生の画面へ</button>
       </div>
     </section>
 
     <!-- ④ 先生の画面 -->
-    <section id="view-teacher" class="view md-stack">
+    <section id="view-teacher" class="view md-stack" role="tabpanel" aria-labelledby="tab-teacher">
       <div class="teacher-head">
-        <h2 class="md-headline-small">クラスの「説明に詰まったところ」</h2>
+        <h2 class="md-headline-small" tabindex="-1">クラスの「説明に詰まったところ」</h2>
         <select id="tsUnit" class="md-field__input ts-select" aria-label="単元"></select>
       </div>
       <p class="md-body-medium md-on-surface-variant">架空のクラス（28人）のデータと、このデモで教えた回を合わせています。成績評価には使いません。次の授業で何を取り上げるかを決める材料です。デモの回の判定は、先生が直したあとの値で数えます。</p>
@@ -192,7 +230,7 @@
 
   <div id="snackbar" class="md-snackbar hidden" role="status"></div>
 
-  <script src="/static/mock_api.js?v=7"></script>
-  <script src="/static/app.js?v=7"></script>
+  <script src="/static/mock_api.js?v=8"></script>
+  <script src="/static/app.js?v=8"></script>
 </body>
 </html>

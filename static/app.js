@@ -24,7 +24,7 @@ const app = {
 function esc(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 }
-const icon = (name, cls = "") => `<span class="material-symbols-outlined ${cls}">${name}</span>`;
+const icon = (name, cls = "") => `<span class="material-symbols-outlined ${cls}" aria-hidden="true">${name}</span>`;
 const tag = (s) => `<span class="md-tag ${s.cls}">${icon(s.icon)}${esc(s.label ?? s.text)}</span>`;
 const initial = (name) => esc(String(name).charAt(0));
 
@@ -48,24 +48,67 @@ async function api(path, body) {
 
 function snackbar(text) {
   const el = $("snackbar");
-  el.textContent = text;
   el.classList.remove("hidden");
+  el.textContent = text;
   clearTimeout(snackbar.timer);
   snackbar.timer = setTimeout(() => el.classList.add("hidden"), 4000);
 }
 
 // ---- 画面切り替え ----
-function show(step) {
+const tabs = () => [...document.querySelectorAll(".step")];
+
+// focusHeading: ボタンで次の画面へ進んだときは、新しい画面の見出しにフォーカスを移す（タブで切り替えたときはタブに残す）
+function show(step, { focusHeading = false } = {}) {
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === `view-${step}`));
-  document.querySelectorAll(".step").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.step === step)));
+  tabs().forEach((b) => {
+    const on = b.dataset.step === step;
+    b.setAttribute("aria-selected", String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
   if (step === "teacher") loadTeacher();
   window.scrollTo({ top: 0 });
+  if (focusHeading) $(`view-${step}`).querySelector("h2")?.focus({ preventScroll: true });
 }
-document.querySelectorAll(".step").forEach((b) => b.addEventListener("click", () => !b.disabled && show(b.dataset.step)));
+tabs().forEach((b) => b.addEventListener("click", () => !b.disabled && show(b.dataset.step)));
+// タブの中は ← → Home End で移る（えらべないタブは飛ばす）
+document.querySelector(".steps").addEventListener("keydown", (e) => {
+  const list = tabs().filter((b) => !b.disabled);
+  const i = list.indexOf(document.activeElement);
+  if (i < 0) return;
+  const next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: list.length - 1 }[e.key];
+  if (next === undefined) return;
+  e.preventDefault();
+  const b = list[(next + list.length) % list.length];
+  b.focus();
+  show(b.dataset.step);
+});
 function enableStep(step) { document.querySelector(`.step[data-step="${step}"]`).disabled = false; }
 
 // ---- ① 単元選択 ----
+const QUICK_START_UNIT = "math6_fraction_div";
+const PRIVACY = {
+  static: "判定はこのブラウザの中だけで行います。入力はサーバーにも Gemini にも送りません。",
+  mock: "判定は手元のサーバーで行います。Gemini は使いません。",
+  live: "生徒役の返事に Gemini API を使います。入力は Gemini に送られます。",
+};
+
 async function init() {
+  try {
+    await loadUnits();
+  } catch (e) {
+    showLoadError(e);
+  }
+}
+
+function showLoadError(e) {
+  const where = window.APP_MODE === "static" ? "デモのデータ（data/*.json）" : "サーバー";
+  $("loadErrorText").textContent = `${where}に届きませんでした。通信の状態を確かめて、再読み込みしてください。（${e.message}）`;
+  $("loadError").classList.remove("hidden");
+  $("quickStartBtn").disabled = true;
+}
+$("reloadBtn").addEventListener("click", () => location.reload());
+
+async function loadUnits() {
   const health = await api("/api/health");
   const badge = $("modeBadge");
   const live = health.mode === "live";
@@ -79,6 +122,8 @@ async function init() {
   badge.innerHTML = b.html;
   badge.title = b.title;
   $("judgeNote").classList.toggle("hidden", live);
+  $("privacyText").textContent = PRIVACY[health.mode] || PRIVACY.mock;
+  $("privacyNote").classList.remove("hidden");
 
   app.units = await api("/api/units");
   $("unitList").innerHTML = app.units.map((u, i) => `
@@ -94,7 +139,20 @@ async function init() {
   $("unitList").querySelectorAll(".unit-item").forEach((b) => b.addEventListener("click", () => selectUnit(b.dataset.id)));
   $("tsUnit").innerHTML = app.units.map((u) => `<option value="${u.id}">${esc(u.grade)} ${esc(u.subject)}「${esc(u.title)}」</option>`).join("");
   $("tsUnit").addEventListener("change", loadTeacher);
+  const quick = app.units.find((u) => u.id === QUICK_START_UNIT) || app.units[0];
+  if (quick) {
+    $("quickStartBtn").textContent = "";
+    $("quickStartBtn").insertAdjacentHTML("beforeend", `${icon("play_arrow")}まず${esc(quick.title)}で試す`);
+    $("quickStartBtn").dataset.id = quick.id;
+    $("quickStartBtn").disabled = false;
+  }
 }
+
+// 導線：単元をえらんで、そのまま教える画面へ
+$("quickStartBtn").addEventListener("click", async (e) => {
+  await selectUnit(e.currentTarget.dataset.id);
+  startTeaching();
+});
 
 async function selectUnit(id) {
   document.querySelectorAll(".unit-item").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.id === id)));
@@ -129,6 +187,7 @@ function startTeaching() {
   $("tName").textContent = u.character.name;
   $("sName2").textContent = u.character.name;
   $("tUnit").textContent = `${u.grade} ${u.subject}「${u.title}」`;
+  $("teachTitle").textContent = `${u.character.name}に「${u.title}」を教える`;
   $("chatLog").innerHTML = "";
   $("hintBox").classList.add("hidden");
   $("convincedBox").classList.add("hidden");
@@ -147,7 +206,7 @@ function startTeaching() {
   }));
   renderMeter([]);
   enableStep("teach");
-  show("teach");
+  show("teach", { focusHeading: true });
 }
 
 function setMood(mood) {
@@ -222,6 +281,7 @@ async function say(text) {
     if (res.state.convinced) {
       $("convincedBox").classList.remove("hidden");
       $("hintBox").classList.add("hidden");
+      $("toReflectBtn").focus();
     }
   } catch (e) {
     typing.innerHTML = `<span class="md-body-small">エラーが起きました：${esc(e.message)}</span>`;
@@ -293,7 +353,7 @@ async function openReflection() {
   renderCheck();
   $("submitBtn").disabled = false;
   enableStep("reflect");
-  show("reflect");
+  show("reflect", { focusHeading: true });
 }
 
 // 先生の確認：条件ごとの判定を直す。直した値はクラスの集計に入る
@@ -350,7 +410,7 @@ $("submitBtn").addEventListener("click", async () => {
   $("submitBtn").disabled = true;
   await api("/api/teacher/sessions", { unit_id: app.unit.id, state: app.state, overrides: app.overrides });
   $("tsUnit").value = app.unit.id;
-  show("teacher");
+  show("teacher", { focusHeading: true });
   snackbar("このデモの回をクラスの集計に加えました");
 });
 
@@ -387,4 +447,8 @@ async function loadTeacher() {
   }</tbody>`;
 }
 
+// 途中の通信に失敗したときも、黙って止まらないように知らせる
+window.addEventListener("unhandledrejection", (e) => snackbar(`うまく読み込めませんでした。再読み込みしてください（${e.reason?.message || e.reason}）`));
+
+tabs().forEach((b) => { b.tabIndex = b.getAttribute("aria-selected") === "true" ? 0 : -1; });
 init();

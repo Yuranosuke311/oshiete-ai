@@ -1,0 +1,1466 @@
+{
+ "math6_fraction_div": [
+  {
+   "student": "児童01",
+   "child_turns": 4,
+   "convinced": true,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "met"
+   },
+   "stuck": [],
+   "vague": [
+    "rule_only"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童02",
+   "child_turns": 9,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_bigger",
+    "why_reciprocal"
+   ],
+   "vague": [
+    "rule_only",
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "why_bigger": "半分じゃなくて 4 だよ。",
+    "why_reciprocal": "わり算はひっくり返すとかけ算になるから。"
+   }
+  },
+  {
+   "student": "児童03",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "partial",
+    "why_reciprocal": "none"
+   },
+   "stuck": [
+    "why_bigger",
+    "why_reciprocal"
+   ],
+   "vague": [
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "why_bigger": "1/2 でわると 2 倍になるって決まってる。"
+   }
+  },
+  {
+   "student": "児童04",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_reciprocal"
+   ],
+   "vague": [
+    "rule_only"
+   ],
+   "stuck_utterances": {
+    "why_reciprocal": "先生がひっくり返すって言ってた。"
+   }
+  },
+  {
+   "student": "児童05",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_reciprocal"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "why_reciprocal": "先生がひっくり返すって言ってた。"
+   }
+  },
+  {
+   "student": "児童06",
+   "child_turns": 5,
+   "convinced": true,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "met"
+   },
+   "stuck": [
+    "why_reciprocal"
+   ],
+   "vague": [
+    "rule_only"
+   ],
+   "stuck_utterances": {
+    "why_reciprocal": "逆数にすればいいの。そう習った。"
+   }
+  },
+  {
+   "student": "児童07",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "partial",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_bigger",
+    "why_reciprocal"
+   ],
+   "vague": [
+    "rule_only"
+   ],
+   "stuck_utterances": {
+    "why_bigger": "答えは大きくなるの。かけ算と同じ。",
+    "why_reciprocal": "先生がひっくり返すって言ってた。"
+   }
+  },
+  {
+   "student": "児童08",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_reciprocal"
+   ],
+   "vague": [
+    "rule_only"
+   ],
+   "stuck_utterances": {
+    "why_reciprocal": "わり算はひっくり返すとかけ算になるから。"
+   }
+  },
+  {
+   "student": "児童09",
+   "child_turns": 3,
+   "convinced": true,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "met"
+   },
+   "stuck": [],
+   "vague": [],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童10",
+   "child_turns": 7,
+   "convinced": true,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "met"
+   },
+   "stuck": [
+    "why_bigger"
+   ],
+   "vague": [
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "why_bigger": "答えは大きくなるの。かけ算と同じ。"
+   }
+  },
+  {
+   "student": "児童11",
+   "child_turns": 7,
+   "convinced": true,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "met"
+   },
+   "stuck": [
+    "why_reciprocal"
+   ],
+   "vague": [
+    "rule_only",
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "why_reciprocal": "ひっくり返してかけるルールなんだよ。"
+   }
+  },
+  {
+   "student": "児童12",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_reciprocal"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "why_reciprocal": "ひっくり返してかけるルールなんだよ。"
+   }
+  },
+  {
+   "student": "児童13",
+   "child_turns": 10,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_bigger",
+    "why_reciprocal"
+   ],
+   "vague": [
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "why_bigger": "答えは大きくなるの。かけ算と同じ。",
+    "why_reciprocal": "わり算はひっくり返すとかけ算になるから。"
+   }
+  },
+  {
+   "student": "児童14",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "none",
+    "why_reciprocal": "met"
+   },
+   "stuck": [
+    "why_bigger"
+   ],
+   "vague": [
+    "rule_only"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童15",
+   "child_turns": 4,
+   "convinced": true,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "met"
+   },
+   "stuck": [],
+   "vague": [
+    "rule_only",
+    "unsure"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童16",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_reciprocal"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "why_reciprocal": "わり算はひっくり返すとかけ算になるから。"
+   }
+  },
+  {
+   "student": "児童17",
+   "child_turns": 9,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "partial",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_bigger",
+    "why_reciprocal"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "why_bigger": "4 になるんだよ。計算したらそうなるから。",
+    "why_reciprocal": "わり算はひっくり返すとかけ算になるから。"
+   }
+  },
+  {
+   "student": "児童18",
+   "child_turns": 6,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "partial",
+    "why_reciprocal": "met"
+   },
+   "stuck": [
+    "why_bigger"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "why_bigger": "答えは大きくなるの。かけ算と同じ。"
+   }
+  },
+  {
+   "student": "児童19",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "none"
+   },
+   "stuck": [
+    "why_reciprocal"
+   ],
+   "vague": [
+    "unsure"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童20",
+   "child_turns": 9,
+   "convinced": true,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "met"
+   },
+   "stuck": [
+    "why_bigger",
+    "why_reciprocal"
+   ],
+   "vague": [
+    "rule_only"
+   ],
+   "stuck_utterances": {
+    "why_bigger": "半分じゃなくて 4 だよ。",
+    "why_reciprocal": "わり算はひっくり返すとかけ算になるから。"
+   }
+  },
+  {
+   "student": "児童21",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "none",
+    "why_reciprocal": "met"
+   },
+   "stuck": [
+    "why_bigger"
+   ],
+   "vague": [
+    "rule_only"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童22",
+   "child_turns": 10,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "none",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_bigger",
+    "why_reciprocal"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "why_reciprocal": "わり算はひっくり返すとかけ算になるから。"
+   }
+  },
+  {
+   "student": "児童23",
+   "child_turns": 6,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "none"
+   },
+   "stuck": [
+    "why_reciprocal"
+   ],
+   "vague": [
+    "unsure"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童24",
+   "child_turns": 10,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "partial",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_bigger",
+    "why_reciprocal"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "why_bigger": "1/2 でわると 2 倍になるって決まってる。",
+    "why_reciprocal": "先生がひっくり返すって言ってた。"
+   }
+  },
+  {
+   "student": "児童25",
+   "child_turns": 8,
+   "convinced": true,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "met"
+   },
+   "stuck": [
+    "why_bigger",
+    "why_reciprocal"
+   ],
+   "vague": [
+    "rule_only"
+   ],
+   "stuck_utterances": {
+    "why_bigger": "1/2 でわると 2 倍になるって決まってる。",
+    "why_reciprocal": "逆数にすればいいの。そう習った。"
+   }
+  },
+  {
+   "student": "児童26",
+   "child_turns": 9,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "partial",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_bigger",
+    "why_reciprocal"
+   ],
+   "vague": [
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "why_bigger": "答えは大きくなるの。かけ算と同じ。",
+    "why_reciprocal": "先生がひっくり返すって言ってた。"
+   }
+  },
+  {
+   "student": "児童27",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "partial"
+   },
+   "stuck": [
+    "why_bigger",
+    "why_reciprocal"
+   ],
+   "vague": [
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "why_bigger": "答えは大きくなるの。かけ算と同じ。",
+    "why_reciprocal": "ひっくり返してかけるルールなんだよ。"
+   }
+  },
+  {
+   "student": "児童28",
+   "child_turns": 7,
+   "convinced": true,
+   "criteria": {
+    "why_bigger": "met",
+    "why_reciprocal": "met"
+   },
+   "stuck": [
+    "why_bigger"
+   ],
+   "vague": [
+    "rule_only",
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "why_bigger": "1/2 でわると 2 倍になるって決まってる。"
+   }
+  }
+ ],
+ "sci9_falling": [
+  {
+   "student": "児童01",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "same_without_air"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {
+    "same_without_air": "同じ速さで落ちるって教科書に書いてあった。"
+   }
+  },
+  {
+   "student": "児童02",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "partial",
+    "same_without_air": "none"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {
+    "air_resistance": "形がちがうから。"
+   }
+  },
+  {
+   "student": "児童03",
+   "child_turns": 6,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "same_without_air"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "same_without_air": "同じ速さで落ちるって教科書に書いてあった。"
+   }
+  },
+  {
+   "student": "児童04",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "air_resistance": "羽は軽いから遅いだけで、本当は同じ。",
+    "same_without_air": "重力はみんな同じだから同時。"
+   }
+  },
+  {
+   "student": "児童05",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "air_resistance": "羽は軽いから遅いだけで、本当は同じ。",
+    "same_without_air": "重さは関係なくて同時に落ちるよ。"
+   }
+  },
+  {
+   "student": "児童06",
+   "child_turns": 10,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "partial",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "air_resistance": "形がちがうから。",
+    "same_without_air": "重さは関係なくて同時に落ちるよ。"
+   }
+  },
+  {
+   "student": "児童07",
+   "child_turns": 5,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "partial",
+    "same_without_air": "met"
+   },
+   "stuck": [
+    "air_resistance"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "air_resistance": "羽は軽いから遅いだけで、本当は同じ。"
+   }
+  },
+  {
+   "student": "児童08",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "none",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "same_without_air": "重さは関係なくて同時に落ちるよ。"
+   }
+  },
+  {
+   "student": "児童09",
+   "child_turns": 4,
+   "convinced": true,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "met"
+   },
+   "stuck": [],
+   "vague": [],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童10",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "none"
+   },
+   "stuck": [
+    "same_without_air"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童11",
+   "child_turns": 6,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "partial",
+    "same_without_air": "met"
+   },
+   "stuck": [
+    "air_resistance"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "air_resistance": "羽はひらひらしてるから遅いんだよ。"
+   }
+  },
+  {
+   "student": "児童12",
+   "child_turns": 6,
+   "convinced": true,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "met"
+   },
+   "stuck": [
+    "air_resistance"
+   ],
+   "vague": [
+    "term_only",
+    "rule_only",
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "air_resistance": "形がちがうから。"
+   }
+  },
+  {
+   "student": "児童13",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "none"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [
+    "term_only",
+    "rule_only"
+   ],
+   "stuck_utterances": {
+    "air_resistance": "形がちがうから。"
+   }
+  },
+  {
+   "student": "児童14",
+   "child_turns": 10,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "none",
+    "same_without_air": "none"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [
+    "rule_only"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童15",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {
+    "air_resistance": "羽はひらひらしてるから遅いんだよ。",
+    "same_without_air": "重さは関係なくて同時に落ちるよ。"
+   }
+  },
+  {
+   "student": "児童16",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "same_without_air"
+   ],
+   "vague": [
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "same_without_air": "同じ速さで落ちるって教科書に書いてあった。"
+   }
+  },
+  {
+   "student": "児童17",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "partial",
+    "same_without_air": "none"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "air_resistance": "羽は軽いから遅いだけで、本当は同じ。"
+   }
+  },
+  {
+   "student": "児童18",
+   "child_turns": 6,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "same_without_air"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "same_without_air": "重さは関係なくて同時に落ちるよ。"
+   }
+  },
+  {
+   "student": "児童19",
+   "child_turns": 3,
+   "convinced": true,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "met"
+   },
+   "stuck": [],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童20",
+   "child_turns": 10,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "none"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "air_resistance": "形がちがうから。"
+   }
+  },
+  {
+   "student": "児童21",
+   "child_turns": 6,
+   "convinced": true,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "met"
+   },
+   "stuck": [
+    "air_resistance"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {
+    "air_resistance": "形がちがうから。"
+   }
+  },
+  {
+   "student": "児童22",
+   "child_turns": 10,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "none",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {
+    "same_without_air": "同じ速さで落ちるって教科書に書いてあった。"
+   }
+  },
+  {
+   "student": "児童23",
+   "child_turns": 6,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "same_without_air"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {
+    "same_without_air": "重力はみんな同じだから同時。"
+   }
+  },
+  {
+   "student": "児童24",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "partial",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "air_resistance": "羽は軽いから遅いだけで、本当は同じ。",
+    "same_without_air": "重力はみんな同じだから同時。"
+   }
+  },
+  {
+   "student": "児童25",
+   "child_turns": 5,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "same_without_air"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "same_without_air": "重さは関係なくて同時に落ちるよ。"
+   }
+  },
+  {
+   "student": "児童26",
+   "child_turns": 9,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [
+    "rule_only"
+   ],
+   "stuck_utterances": {
+    "air_resistance": "形がちがうから。",
+    "same_without_air": "重さは関係なくて同時に落ちるよ。"
+   }
+  },
+  {
+   "student": "児童27",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "air_resistance": "partial",
+    "same_without_air": "partial"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "air_resistance": "羽はひらひらしてるから遅いんだよ。",
+    "same_without_air": "重力はみんな同じだから同時。"
+   }
+  },
+  {
+   "student": "児童28",
+   "child_turns": 9,
+   "convinced": true,
+   "criteria": {
+    "air_resistance": "met",
+    "same_without_air": "met"
+   },
+   "stuck": [
+    "air_resistance",
+    "same_without_air"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "air_resistance": "羽はひらひらしてるから遅いんだよ。",
+    "same_without_air": "重さは関係なくて同時に落ちるよ。"
+   }
+  }
+ ],
+ "sci6_plant": [
+  {
+   "student": "児童01",
+   "child_turns": 9,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "partial",
+    "evidence_starch": "partial"
+   },
+   "stuck": [
+    "leaf_makes_starch",
+    "evidence_starch"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "leaf_makes_starch": "光合成で栄養をとってる。",
+    "evidence_starch": "実験したらわかったよ。"
+   }
+  },
+  {
+   "student": "児童02",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "partial",
+    "evidence_starch": "none"
+   },
+   "stuck": [
+    "leaf_makes_starch",
+    "evidence_starch"
+   ],
+   "vague": [
+    "term_only",
+    "rule_only"
+   ],
+   "stuck_utterances": {
+    "leaf_makes_starch": "日光で育つんだよ。"
+   }
+  },
+  {
+   "student": "児童03",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "partial",
+    "evidence_starch": "met"
+   },
+   "stuck": [
+    "leaf_makes_starch",
+    "evidence_starch"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "leaf_makes_starch": "光合成で栄養をとってる。",
+    "evidence_starch": "教科書に書いてあった。"
+   }
+  },
+  {
+   "student": "児童04",
+   "child_turns": 5,
+   "convinced": true,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "met"
+   },
+   "stuck": [
+    "evidence_starch"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "evidence_starch": "前に調べたことがある。"
+   }
+  },
+  {
+   "student": "児童05",
+   "child_turns": 6,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "partial",
+    "evidence_starch": "met"
+   },
+   "stuck": [
+    "leaf_makes_starch"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {
+    "leaf_makes_starch": "光合成で栄養をとってる。"
+   }
+  },
+  {
+   "student": "児童06",
+   "child_turns": 7,
+   "convinced": true,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "met"
+   },
+   "stuck": [
+    "evidence_starch"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "evidence_starch": "前に調べたことがある。"
+   }
+  },
+  {
+   "student": "児童07",
+   "child_turns": 10,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "partial",
+    "evidence_starch": "partial"
+   },
+   "stuck": [
+    "leaf_makes_starch",
+    "evidence_starch"
+   ],
+   "vague": [
+    "rule_only"
+   ],
+   "stuck_utterances": {
+    "leaf_makes_starch": "光合成で栄養をとってる。",
+    "evidence_starch": "前に調べたことがある。"
+   }
+  },
+  {
+   "student": "児童08",
+   "child_turns": 3,
+   "convinced": true,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "met"
+   },
+   "stuck": [],
+   "vague": [],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童09",
+   "child_turns": 6,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "partial",
+    "evidence_starch": "met"
+   },
+   "stuck": [
+    "leaf_makes_starch"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {
+    "leaf_makes_starch": "光合成するから土はいらないよ。"
+   }
+  },
+  {
+   "student": "児童10",
+   "child_turns": 6,
+   "convinced": true,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "met"
+   },
+   "stuck": [
+    "evidence_starch"
+   ],
+   "vague": [
+    "term_only",
+    "rule_only"
+   ],
+   "stuck_utterances": {
+    "evidence_starch": "実験したらわかったよ。"
+   }
+  },
+  {
+   "student": "児童11",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "none"
+   },
+   "stuck": [
+    "evidence_starch"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童12",
+   "child_turns": 7,
+   "convinced": true,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "met"
+   },
+   "stuck": [
+    "leaf_makes_starch"
+   ],
+   "vague": [
+    "term_only",
+    "rule_only"
+   ],
+   "stuck_utterances": {
+    "leaf_makes_starch": "日光で育つんだよ。"
+   }
+  },
+  {
+   "student": "児童13",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "none"
+   },
+   "stuck": [
+    "evidence_starch"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童14",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "partial"
+   },
+   "stuck": [
+    "evidence_starch"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {
+    "evidence_starch": "教科書に書いてあった。"
+   }
+  },
+  {
+   "student": "児童15",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "partial",
+    "evidence_starch": "met"
+   },
+   "stuck": [
+    "leaf_makes_starch"
+   ],
+   "vague": [
+    "term_only",
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "leaf_makes_starch": "光合成で栄養をとってる。"
+   }
+  },
+  {
+   "student": "児童16",
+   "child_turns": 3,
+   "convinced": true,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "met"
+   },
+   "stuck": [],
+   "vague": [],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童17",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "partial"
+   },
+   "stuck": [
+    "leaf_makes_starch",
+    "evidence_starch"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "leaf_makes_starch": "日光で育つんだよ。",
+    "evidence_starch": "実験したらわかったよ。"
+   }
+  },
+  {
+   "student": "児童18",
+   "child_turns": 8,
+   "convinced": true,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "met"
+   },
+   "stuck": [
+    "evidence_starch"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "evidence_starch": "実験したらわかったよ。"
+   }
+  },
+  {
+   "student": "児童19",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "partial",
+    "evidence_starch": "partial"
+   },
+   "stuck": [
+    "leaf_makes_starch",
+    "evidence_starch"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "leaf_makes_starch": "日光で育つんだよ。",
+    "evidence_starch": "前に調べたことがある。"
+   }
+  },
+  {
+   "student": "児童20",
+   "child_turns": 6,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "none"
+   },
+   "stuck": [
+    "evidence_starch"
+   ],
+   "vague": [
+    "term_only",
+    "rule_only"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童21",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "partial",
+    "evidence_starch": "met"
+   },
+   "stuck": [
+    "leaf_makes_starch"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "leaf_makes_starch": "日光で育つんだよ。"
+   }
+  },
+  {
+   "student": "児童22",
+   "child_turns": 6,
+   "convinced": true,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "met"
+   },
+   "stuck": [
+    "leaf_makes_starch"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "leaf_makes_starch": "日光で育つんだよ。"
+   }
+  },
+  {
+   "student": "児童23",
+   "child_turns": 9,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "none",
+    "evidence_starch": "none"
+   },
+   "stuck": [
+    "leaf_makes_starch",
+    "evidence_starch"
+   ],
+   "vague": [],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童24",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "partial",
+    "evidence_starch": "none"
+   },
+   "stuck": [
+    "leaf_makes_starch",
+    "evidence_starch"
+   ],
+   "vague": [],
+   "stuck_utterances": {
+    "leaf_makes_starch": "光合成するから土はいらないよ。"
+   }
+  },
+  {
+   "student": "児童25",
+   "child_turns": 4,
+   "convinced": true,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "met"
+   },
+   "stuck": [],
+   "vague": [],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童26",
+   "child_turns": 8,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "partial",
+    "evidence_starch": "partial"
+   },
+   "stuck": [
+    "leaf_makes_starch",
+    "evidence_starch"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {
+    "leaf_makes_starch": "光合成で栄養をとってる。",
+    "evidence_starch": "教科書に書いてあった。"
+   }
+  },
+  {
+   "student": "児童27",
+   "child_turns": 7,
+   "convinced": false,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "none"
+   },
+   "stuck": [
+    "evidence_starch"
+   ],
+   "vague": [
+    "term_only"
+   ],
+   "stuck_utterances": {}
+  },
+  {
+   "student": "児童28",
+   "child_turns": 10,
+   "convinced": true,
+   "criteria": {
+    "leaf_makes_starch": "met",
+    "evidence_starch": "met"
+   },
+   "stuck": [
+    "leaf_makes_starch",
+    "evidence_starch"
+   ],
+   "vague": [
+    "unsure"
+   ],
+   "stuck_utterances": {
+    "leaf_makes_starch": "光合成するから土はいらないよ。",
+    "evidence_starch": "実験したらわかったよ。"
+   }
+  }
+ ]
+}

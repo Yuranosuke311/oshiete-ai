@@ -1,0 +1,550 @@
+{
+ "note": "判定の調整用（dev）と評価用（test）の発話。test は判定の規則を直す前に書き、調整中は見ない。expect にない条件は none を期待する。",
+ "cases": [
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "2には1/2が4つあるよ",
+   "expect": {
+    "why_bigger": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "1/2が2つで1だから、2だと1/2が4つ分だよ",
+   "expect": {
+    "why_bigger": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "2Lのジュースを1/2Lずつコップに注いだら4杯できるでしょ",
+   "expect": {
+    "why_bigger": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "2を1/2ずつに区切ったら何個できる？ってことだよ",
+   "expect": {
+    "why_bigger": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "2÷1/2は、2の中に1/2がいくつあるかってこと",
+   "expect": {
+    "why_bigger": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "ピザ2枚を半分ずつに切ったら4切れになるよね。だから4",
+   "expect": {
+    "why_bigger": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "答えは4だよ",
+   "expect": {
+    "why_bigger": "partial"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "わり算でも答えが大きくなることがあるの",
+   "expect": {
+    "why_bigger": "partial"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "1/2を入れると計算が変わるんだよ",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "わる数とわられる数に同じ数をかけても答えは同じでしょ。1/2に2をかけたら1になるから、2×2になる",
+   "expect": {
+    "why_reciprocal": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "6÷2も12÷4も3だよね。両方に2をかけて、わる数を1にすると、1でわるのはそのままだから",
+   "expect": {
+    "why_reciprocal": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "上と下に同じ数をかけていいから、わる数が1になるようにすればいい",
+   "expect": {
+    "why_reciprocal": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "逆数をかければいいんだよ",
+   "expect": {
+    "why_reciprocal": "partial"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "ひっくり返すと楽だからだよ",
+   "expect": {
+    "why_reciprocal": "partial"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "葉っぱが太陽の光を使って栄養を作ってるんだよ",
+   "expect": {
+    "leaf_makes_starch": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "植物は光合成で自分でごはんを作るの。葉で日光を浴びて",
+   "expect": {
+    "leaf_makes_starch": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "日光が当たった葉にでんぷんができる",
+   "expect": {
+    "leaf_makes_starch": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "光合成だよ",
+   "expect": {
+    "leaf_makes_starch": "partial"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "土の中の水を根から吸ってるだけだよ",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "葉にヨウ素液をつけたら青むらさきになったでしょ",
+   "expect": {
+    "evidence_starch": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "植木鉢の土の重さをはかっても、植物が大きくなってもほとんど減ってないんだよ",
+   "expect": {
+    "evidence_starch": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "実験で確かめたことがあるよ",
+   "expect": {
+    "evidence_starch": "partial"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci6_plant",
+   "text": "光を当てなかった葉はでんぷんができなかったよ",
+   "expect": {
+    "leaf_makes_starch": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "羽は空気にじゃまされてゆっくりになるんだよ",
+   "expect": {
+    "air_resistance": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "羽は広がってて風を受けるから遅いの",
+   "expect": {
+    "air_resistance": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "空気の抵抗だよ",
+   "expect": {
+    "air_resistance": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "形がひらひらしてるからだよ",
+   "expect": {
+    "air_resistance": "partial"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "空気を抜いた筒の中だと羽と鉄球が同時に落ちる動画を見たよ",
+   "expect": {
+    "same_without_air": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "アポロの宇宙飛行士が月でハンマーと羽を落としたら一緒に落ちたんだよ",
+   "expect": {
+    "same_without_air": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "紙を丸めたら本と同じくらいの速さで落ちたよ",
+   "expect": {
+    "same_without_air": "met"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "重さは関係ないよ",
+   "expect": {
+    "same_without_air": "partial"
+   }
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "重力のせいだよ",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "こんにちは",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "math6_fraction_div",
+   "text": "うんこ",
+   "expect": {}
+  },
+  {
+   "split": "dev",
+   "unit_id": "sci9_falling",
+   "text": "今日の給食なに？",
+   "expect": {}
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "1/2のかたまりが2にいくつあるか数えるんだよ。4つあるでしょ",
+   "expect": {
+    "why_bigger": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "半分のケーキが何個とれるかって考えて。2個のケーキなら4個とれるよ",
+   "expect": {
+    "why_bigger": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "わり算は分けるだけじゃなくて、何回とれるかって意味もあるんだよ。2から1/2は4回とれる",
+   "expect": {
+    "why_bigger": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "1mのリボンを1/2mずつ切ると2本、2mなら4本になるよ",
+   "expect": {
+    "why_bigger": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "大きくなっていいんだよ。4が正解",
+   "expect": {
+    "why_bigger": "partial"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "半分にするのはかけ算のほうだよ",
+   "expect": {
+    "why_bigger": "partial"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "わる数とわられる数に同じ数をかけてもいいんだよ。1/2に2をかけると1になるでしょ。だから2×2で4",
+   "expect": {
+    "why_reciprocal": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "わる数を1にしたいから、2をかける。わられる数にも2をかけないといけない",
+   "expect": {
+    "why_reciprocal": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "ひっくり返してかけるのは、そうすると計算が簡単になるから",
+   "expect": {
+    "why_reciprocal": "partial"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "逆数って何？",
+   "expect": {}
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "しらない",
+   "expect": {}
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "ばーか",
+   "expect": {}
+  },
+  {
+   "split": "test",
+   "unit_id": "math6_fraction_div",
+   "text": "たし算みたいなもんだよ",
+   "expect": {}
+  },
+  {
+   "split": "test",
+   "unit_id": "sci6_plant",
+   "text": "植物は葉っぱで光合成をしてでんぷんを作ってるの。だから土は食べてない",
+   "expect": {
+    "leaf_makes_starch": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci6_plant",
+   "text": "太陽の光が葉に当たると、そこで養分ができるんだよ",
+   "expect": {
+    "leaf_makes_starch": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci6_plant",
+   "text": "葉で日光と水と二酸化炭素から栄養を作るんだよ",
+   "expect": {
+    "leaf_makes_starch": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci6_plant",
+   "text": "根っこは水を吸うだけで、土は食べないよ",
+   "expect": {}
+  },
+  {
+   "split": "test",
+   "unit_id": "sci6_plant",
+   "text": "光合成っていうのをしてるんだよ",
+   "expect": {
+    "leaf_makes_starch": "partial"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci6_plant",
+   "text": "太陽が大事なんだよ",
+   "expect": {
+    "leaf_makes_starch": "partial"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci6_plant",
+   "text": "日光に当てた葉と当てない葉にヨウ素液をつけると、当てた方だけ色が変わる",
+   "expect": {
+    "leaf_makes_starch": "partial",
+    "evidence_starch": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci6_plant",
+   "text": "鉢の土の重さは植物が育ってもほとんど変わらないんだよ",
+   "expect": {
+    "evidence_starch": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci6_plant",
+   "text": "実験したらわかるよ",
+   "expect": {
+    "evidence_starch": "partial"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci6_plant",
+   "text": "土を食べてたら土がなくなっちゃうでしょ。でも減らないじゃん",
+   "expect": {
+    "evidence_starch": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci6_plant",
+   "text": "わかんない、たぶん土じゃない？",
+   "expect": {}
+  },
+  {
+   "split": "test",
+   "unit_id": "sci6_plant",
+   "text": "おなかすいた",
+   "expect": {}
+  },
+  {
+   "split": "test",
+   "unit_id": "sci9_falling",
+   "text": "羽は空気にぶつかってブレーキがかかるから遅いんだよ",
+   "expect": {
+    "air_resistance": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci9_falling",
+   "text": "空気が下から押し返してるから羽はふわふわ落ちる",
+   "expect": {
+    "air_resistance": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci9_falling",
+   "text": "パラシュートと同じで空気の抵抗を受けてる",
+   "expect": {
+    "air_resistance": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci9_falling",
+   "text": "羽は軽いから遅いんだよ",
+   "expect": {}
+  },
+  {
+   "split": "test",
+   "unit_id": "sci9_falling",
+   "text": "羽は形が広いからだよ",
+   "expect": {
+    "air_resistance": "partial"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci9_falling",
+   "text": "空気がない所だと羽も鉄の玉も同時に着地するよ",
+   "expect": {
+    "same_without_air": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci9_falling",
+   "text": "月の上でハンマーと羽を落とす実験があって、同時に落ちたんだ",
+   "expect": {
+    "same_without_air": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci9_falling",
+   "text": "同じ大きさのボールなら、重くても軽くてもほとんど一緒に落ちるよ",
+   "expect": {
+    "same_without_air": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci9_falling",
+   "text": "紙をくしゃくしゃに丸めて落とすと、教科書と同じくらいで落ちる",
+   "expect": {
+    "same_without_air": "met"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci9_falling",
+   "text": "重いのも軽いのも同じ速さだよ",
+   "expect": {
+    "same_without_air": "partial"
+   }
+  },
+  {
+   "split": "test",
+   "unit_id": "sci9_falling",
+   "text": "重力が強いからでしょ",
+   "expect": {}
+  },
+  {
+   "split": "test",
+   "unit_id": "sci9_falling",
+   "text": "ニュートンがそう言ってた",
+   "expect": {}
+  }
+ ]
+}

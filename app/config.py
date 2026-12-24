@@ -35,7 +35,7 @@ def get_settings() -> Settings:
     mode = os.environ.get("DEMO_MODE", "mock").strip().lower()
     return Settings(
         demo_mode="live" if mode == "live" else "mock",
-        gemini_model=os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"),
+        gemini_model=os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite"),
         gemini_api_key=os.environ.get("GEMINI_API_KEY") or None,
         hint_after_stuck_turns=int(os.environ.get("HINT_AFTER_STUCK_TURNS", "2")),
     )

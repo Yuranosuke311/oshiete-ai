@@ -116,7 +116,14 @@ def gemini_turn(
         from google import genai
         from google.genai import types
 
-        client = genai.Client(api_key=settings.gemini_api_key)
+        # 混雑（503 など）は短い間隔でやり直す。429（上限超過）は待っても直らないので対象にしない
+        retry = types.HttpRetryOptions(
+            attempts=3, initial_delay=1, http_status_codes=[500, 502, 503, 504]
+        )
+        client = genai.Client(
+            api_key=settings.gemini_api_key,
+            http_options=types.HttpOptions(retry_options=retry),
+        )
         response = client.models.generate_content(
             model=settings.gemini_model,
             contents=build_user_prompt(state, history, utterance),
@@ -126,7 +133,7 @@ def gemini_turn(
                 response_schema=_LiveOutput,
                 temperature=0.7,
                 max_output_tokens=600,
-                thinking_config=types.ThinkingConfig(thinking_budget=0),
+                thinking_config=types.ThinkingConfig(thinking_level=types.ThinkingLevel.MINIMAL),
             ),
         )
         parsed = response.parsed
